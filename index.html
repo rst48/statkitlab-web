@@ -3,55 +3,92 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SustainMDS Analyzer v1.0 — Software Analisis RAPFISH-MDS Windows 10/11 | StatKitLab</title>
-  <meta name="description" content="SustainMDS Analyzer Desktop v1.0 oleh StatKitLab: aplikasi mandiri Windows 10/11 64-bit pengganti Add-in Excel RAPFISH-MDS lama. Metodologi transparan, simulasi Monte Carlo 500x, grafik 600 DPI, & ekspor laporan DOCX." />
-  <meta name="keywords" content="RAPFISH, MDS, Multidimensional Scaling, SustainMDS Analyzer, StatKitLab, analisis keberlanjutan, pengganti add-in rapfish excel, software rapfish windows 11, monte carlo rapfish, leverage rapfish" />
+  <title>StatKitLab — Software Analisis Riset Kuantitatif &amp; Prospektif (SustainMDS &amp; ActorMap)</title>
+  <meta name="description" content="StatKitLab mengembangkan perangkat lunak desktop mandiri Windows 10/11 (64-bit) untuk riset ilmiah: SustainMDS Analyzer v1.0 (RAPFISH-MDS) dan ActorMap (pendekatan analisis aktor MACTOR)." />
+  <meta name="keywords" content="StatKitLab, SustainMDS Analyzer, RAPFISH, MDS, Multidimensional Scaling, ActorMap, MACTOR, analisis keberlanjutan, analisis pemangku kepentingan, stakeholder analysis, software riset windows 11" />
   <meta name="author" content="StatKitLab" />
-  <meta name="robots" content="index, follow" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
   <link rel="canonical" href="https://statkitlab.my.id/" />
   <link id="favicon" rel="icon" type="image/png" href="assets/img/logo.png" />
   <meta name="google-site-verification" content="WWUny0z6VhQbWapXdF65d6DR2_dQwbEZqKx0d0pX1kQ" />
-  
-  <!-- Open Graph (Pratinjau Saat Link Dibagikan ke WhatsApp, LinkedIn, Facebook) -->
+
+  <!-- Open Graph / Social Media SEO -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="StatKitLab" />
   <meta property="og:locale" content="id_ID" />
+  <meta property="og:locale:alternate" content="en_US" />
   <meta property="og:url" content="https://statkitlab.my.id/" />
-  <meta property="og:title" content="SustainMDS Analyzer v1.0 — Software Analisis RAPFISH-MDS Windows 10/11" />
-  <meta property="og:description" content="Olah data keberlanjutan RAPFISH-MDS tanpa error Add-in makro Excel. Grafik tajam hingga 600 DPI & auto-generate draf laporan Word (.docx)." />
+  <meta property="og:title" content="StatKitLab — SustainMDS Analyzer (RAPFISH-MDS) &amp; ActorMap (MACTOR)" />
+  <meta property="og:description" content="Ekosistem perangkat lunak desktop mandiri Windows 10/11 64-bit dengan metodologi transparan, grafik resolusi publikasi 600 DPI, dan ekspor laporan otomatis." />
   <meta property="og:image" content="https://statkitlab.my.id/assets/img/hero-preview.png" />
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="SustainMDS Analyzer v1.0 — Software Analisis RAPFISH-MDS" />
-  <meta name="twitter:description" content="Aplikasi desktop mandiri Windows 10/11 64-bit untuk analisis keberlanjutan RAPFISH-MDS dengan metodologi transparan & ekspor DOCX." />
+  <meta name="twitter:title" content="StatKitLab — Software Analisis Riset Windows 10/11" />
+  <meta name="twitter:description" content="SustainMDS Analyzer v1.0 (RAPFISH-MDS) tersedia sekarang, dan ActorMap (pendekatan MACTOR) segera hadir untuk Windows 10/11 64-bit." />
   <meta name="twitter:image" content="https://statkitlab.my.id/assets/img/hero-preview.png" />
 
-  <!-- Schema.org JSON-LD (Structured Data untuk Google Search) -->
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Schema.org JSON-LD (Multi-Product Rich Snippets & FAQ) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Organization",
+        "@id": "https://statkitlab.my.id/#organization",
+        "name": "StatKitLab",
+        "url": "https://statkitlab.my.id/",
+        "logo": "https://statkitlab.my.id/assets/img/logo.png",
+        "email": "statkitlab@gmail.com",
+        "description": "Pengembang perangkat lunak analisis statistik, keberlanjutan, dan pemodelan prospektif mandiri untuk Windows 10/11."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://statkitlab.my.id/#website",
+        "url": "https://statkitlab.my.id/",
+        "name": "StatKitLab",
+        "publisher": { "@id": "https://statkitlab.my.id/#organization" },
+        "inLanguage": ["id-ID", "en-US"]
+      },
+      {
         "@type": "SoftwareApplication",
+        "@id": "https://statkitlab.my.id/#sustainmds",
         "name": "SustainMDS Analyzer Desktop v1.0",
         "operatingSystem": "Windows 10, Windows 11 (64-bit)",
         "applicationCategory": "ScientificApplication",
         "softwareVersion": "1.0 (Core Engine v2.2)",
-        "description": "Program desktop mandiri analisis keberlanjutan RAPFISH-MDS pengganti Add-in makro Excel dengan diagnostik transparan (Stress, R2, Leverage, Monte Carlo) serta ekspor grafik hingga 600 DPI dan laporan DOCX.",
-        "url": "https://statkitlab.my.id/",
+        "description": "Aplikasi desktop mandiri analisis keberlanjutan RAPFISH-MDS tanpa Add-in makro Excel dengan diagnostik transparan (Normalized Stress, R2, Leverage, Monte Carlo 500x), grafik 600 DPI, dan ekspor draf laporan Word (.docx).",
+        "url": "https://statkitlab.my.id/?app=sustainmds#detail-produk",
         "image": "https://statkitlab.my.id/assets/img/hero-preview.png",
-        "author": {
-          "@type": "Organization",
-          "name": "StatKitLab",
-          "url": "https://statkitlab.my.id/"
-        },
+        "author": { "@id": "https://statkitlab.my.id/#organization" },
         "offers": {
           "@type": "AggregateOffer",
           "priceCurrency": "IDR",
           "offerCount": "2",
           "availability": "https://schema.org/InStock",
-          "url": "https://statkitlab.my.id/#lisensi"
+          "url": "https://statkitlab.my.id/?app=sustainmds#detail-produk"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://statkitlab.my.id/#actormap",
+        "name": "ActorMap Desktop v1.0",
+        "operatingSystem": "Windows 10, Windows 11 (64-bit)",
+        "applicationCategory": "ScientificApplication",
+        "softwareVersion": "1.0 (Coming Soon)",
+        "description": "Perangkat lunak desktop mandiri untuk analisis pemangku kepentingan (stakeholder analysis) menggunakan pendekatan prospektif MACTOR (Michel Godet): matriks MDI, MDII, daya saing Ri, konvergensi 3CAA, divergensi 3DAA, dan ambivalensi EQi.",
+        "url": "https://statkitlab.my.id/?app=actormap#detail-produk",
+        "author": { "@id": "https://statkitlab.my.id/#organization" },
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "IDR",
+          "availability": "https://schema.org/PreOrder",
+          "url": "https://statkitlab.my.id/?app=actormap#detail-produk"
         }
       },
       {
@@ -59,10 +96,10 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Apakah SustainMDS Analyzer bisa berjalan di Windows 10 dan Windows 11?",
+            "name": "Apakah perangkat lunak StatKitLab bisa berjalan di Windows 10 dan Windows 11?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Ya, SustainMDS Analyzer mendukung sistem operasi Windows 10 dan Windows 11 (64-bit) secara mandiri tanpa memerlukan instalasi Add-in makro di Microsoft Excel."
+              "text": "Ya, seluruh aplikasi desktop StatKitLab mendukung sistem operasi Windows 10 dan Windows 11 (64-bit) secara mandiri (standalone) tanpa memerlukan instalasi Add-in makro di Microsoft Excel."
             }
           },
           {
@@ -94,6 +131,9 @@
       darkMode: 'class',
       theme: {
         extend: {
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif']
+          },
           colors: {
             brand: {
               teal: '#0D7377',
@@ -101,7 +141,7 @@
               cyan: '#14FFEC',
               navy: '#0F172A',
               surface: '#F8FAFC',
-              shopee: '#EE4D2D'
+              cta: '#EE4D2D'
             }
           }
         }
@@ -117,19 +157,14 @@
   </script>
 
   <!-- =====================================================================
-       PUSAT KONFIGURASI GA4, LINK SHOPEE & GAMBAR (UBAH DI SINI KAPAN SAJA)
+       PUSAT KONFIGURASI GA4, LINK TOKO OFFICIAL & GAMBAR
        ===================================================================== -->
   <script>
     const SITE_CONFIG = {
-      // 1. Measurement ID Google Analytics 4 (Ganti G-XXXXXXXXXX dengan ID dari GA4 Anda)
       gaMeasurementId: "G-VBYN0LZS3L",
-
-      // 2. Tautan Produk Shopee Anda (Tempelkan URL produk asli setelah tayang)
-      shopeeStandardUrl: "https://id.shp.ee/kcaWxs3o",
-      shopeeProUrl: "https://id.shp.ee/uyWDpbdT",
-      shopeeStoreUrl: "https://id.shp.ee/Eq3o1DEi",
-
-      // 3. Daftar Gambar (Cukup timpa file di folder assets/img/ atau ubah nama filenya di sini)
+      standardUrl: "https://id.shp.ee/kcaWxs3o",
+      proUrl: "https://id.shp.ee/uyWDpbdT",
+      storeUrl: "https://id.shp.ee/Eq3o1DEi",
       images: {
         logo: "assets/img/logo.png",
         heroPreview: "assets/img/hero-preview.png",
@@ -142,7 +177,7 @@
       }
     };
 
-    // Inisialisasi Otomatis Google Analytics 4 (gtag.js)
+    // Inisialisasi Google Analytics 4 (gtag.js)
     window.dataLayer = window.dataLayer || [];
     function gtag(){ dataLayer.push(arguments); }
     if (SITE_CONFIG.gaMeasurementId && SITE_CONFIG.gaMeasurementId !== "G-XXXXXXXXXX") {
@@ -150,34 +185,71 @@
       gaScript.async = true;
       gaScript.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(SITE_CONFIG.gaMeasurementId);
       document.head.appendChild(gaScript);
-
       gtag("js", new Date());
       gtag("config", SITE_CONFIG.gaMeasurementId);
     }
   </script>
-  
 </head>
-<body class="bg-brand-surface text-slate-800 dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-brand-teal selection:text-white transition-colors duration-200">
+<body id="top" class="bg-brand-surface text-slate-800 dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-brand-teal selection:text-white transition-colors duration-200 font-sans">
 
-  <!-- NAVBAR -->
+  <!-- =====================================================================
+       1. NAVBAR TINGKAT BRAND (UNIVERSAL MULTI-PRODUK)
+       ===================================================================== -->
   <header class="sticky top-0 z-50 bg-white/90 dark:bg-slate-900/90 backdrop-blur border-b border-slate-200 dark:border-slate-800">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-3">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
+      <a href="#top" class="flex items-center gap-3 shrink-0">
         <img data-img="logo" alt="Logo StatKitLab" class="w-9 h-9 rounded-lg object-cover shadow-sm bg-brand-teal" />
         <span class="font-bold text-xl tracking-tight text-brand-navy dark:text-white">StatKitLab</span>
       </a>
 
+      <!-- Menu Navigasi Desktop -->
       <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300">
-        <a href="#keunggulan" class="hover:text-brand-teal dark:hover:text-teal-400 transition">Keunggulan</a>
-        <a href="#galeri" class="hover:text-brand-teal dark:hover:text-teal-400 transition">Pratinjau Output</a>
-        <a href="#lisensi" class="hover:text-brand-teal dark:hover:text-teal-400 transition">Lisensi</a>
-        <a href="#perbandingan" class="hover:text-brand-teal dark:hover:text-teal-400 transition">Detail Fitur</a>
-        <a href="#aktivasi" class="hover:text-brand-teal dark:hover:text-teal-400 transition">Aktivasi</a>
-        <a href="#faq" class="hover:text-brand-teal dark:hover:text-teal-400 transition">FAQ</a>
+        <a href="#top" data-i18n="nav_home" class="hover:text-brand-teal dark:hover:text-teal-400 transition">Beranda</a>
+        <a href="#katalog" data-i18n="nav_catalog" class="hover:text-brand-teal dark:hover:text-teal-400 transition">Katalog Produk</a>
+
+        <!-- Dropdown Detail Produk -->
+        <div class="relative group">
+          <button type="button" class="inline-flex items-center gap-1 hover:text-brand-teal dark:hover:text-teal-400 transition py-2">
+            <span data-i18n="nav_detail">Detail Produk</span>
+            <svg class="w-3.5 h-3.5 opacity-70" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 transition-all duration-150 absolute left-0 top-full pt-1 w-64 z-50">
+            <div class="bg-white dark:bg-slate-900 rounded-xl shadow-xl border border-slate-200 dark:border-slate-800 p-2 space-y-1">
+              <button type="button" onclick="selectProduct('sustainmds', true)"
+                class="w-full text-left px-3 py-2.5 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition flex items-start justify-between gap-2">
+                <div>
+                  <div class="font-bold text-xs text-brand-navy dark:text-white">SustainMDS Analyzer</div>
+                  <div data-i18n="nav_dd_mds" class="text-[11px] text-slate-500 dark:text-slate-400">Analisis Keberlanjutan RAPFISH-MDS</div>
+                </div>
+                <span data-i18n="badge_avail_short" class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300 shrink-0">Rilis</span>
+              </button>
+              <button type="button" onclick="selectProduct('actormap', true)"
+                class="w-full text-left px-3 py-2.5 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition flex items-start justify-between gap-2">
+                <div>
+                  <div class="font-bold text-xs text-brand-navy dark:text-white">ActorMap Desktop</div>
+                  <div data-i18n="nav_dd_act" class="text-[11px] text-slate-500 dark:text-slate-400">Analisis Aktor (Pendekatan MACTOR)</div>
+                </div>
+                <span data-i18n="badge_soon_short" class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300 shrink-0">Segera</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <a href="#aktivasi" data-i18n="nav_activation" class="hover:text-brand-teal dark:hover:text-teal-400 transition">Aktivasi</a>
+        <a href="#faq" data-i18n="nav_faq" class="hover:text-brand-teal dark:hover:text-teal-400 transition">FAQ</a>
       </nav>
 
-      <div class="flex items-center gap-2.5">
-        <!-- Toggle Tema Terang / Gelap -->
+      <!-- Kontrol Kanan: Toggle Bahasa ID/EN, Toggle Tema & CTA Toko Official -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="langToggle" type="button" aria-label="Ganti Bahasa Indonesia atau Inggris"
+          class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs font-bold tracking-wide hover:bg-slate-100 dark:hover:bg-slate-700 transition">
+          <span id="langBadgeID" class="text-brand-teal dark:text-teal-300">ID</span>
+          <span class="text-slate-300 dark:text-slate-600">|</span>
+          <span id="langBadgeEN" class="text-slate-400 dark:text-slate-500">EN</span>
+        </button>
+
         <button id="themeToggle" type="button" aria-label="Ubah Tema Terang atau Gelap"
           class="p-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-amber-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
           <svg id="iconSun" class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -188,52 +260,68 @@
           </svg>
         </button>
 
-        <a href="#lisensi" class="bg-brand-teal hover:bg-brand-dark text-white text-sm font-semibold px-4 py-2 rounded-lg transition shadow-sm">
-          Beli Lisensi
+        <a data-link="storeUrl" data-ga-plan="Navbar Official Store" target="_blank" rel="noopener noreferrer" data-i18n="nav_cta"
+          class="bg-brand-teal hover:bg-brand-dark text-white text-xs sm:text-sm font-semibold px-3.5 sm:px-4 py-2 rounded-lg transition shadow-sm">
+          Toko Official
         </a>
       </div>
     </div>
+
+    <!-- Bilah Navigasi Cepat Mobile -->
+    <div class="md:hidden border-t border-slate-100 dark:border-slate-800 px-4 py-2 flex items-center gap-4 overflow-x-auto text-xs font-medium text-slate-600 dark:text-slate-300 whitespace-nowrap">
+      <a href="#katalog" data-i18n="nav_catalog" class="font-bold text-brand-teal dark:text-teal-400">Katalog Produk</a>
+      <button type="button" onclick="selectProduct('sustainmds', true)">SustainMDS</button>
+      <button type="button" onclick="selectProduct('actormap', true)">ActorMap</button>
+      <a href="#aktivasi" data-i18n="nav_activation">Aktivasi</a>
+      <a href="#faq" data-i18n="nav_faq">FAQ</a>
+    </div>
   </header>
 
-  <!-- HERO SECTION -->
-  <section class="pt-14 pb-20 px-4 sm:px-6">
+  <!-- =====================================================================
+       2. HERO SECTION (BRAND STATKITLAB & PRODUK UNGGULAN)
+       ===================================================================== -->
+  <section class="pt-14 pb-16 px-4 sm:px-6">
     <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-10 items-center">
       <div class="lg:col-span-6 space-y-6">
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-50 dark:bg-teal-950/60 border border-teal-200 dark:border-teal-800 text-brand-teal dark:text-teal-300 text-xs font-semibold">
-          <span>SustainMDS Analyzer Desktop v1.0</span>
+          <span>StatKitLab Desktop Suite</span>
           <span>•</span>
-          <span>Core Engine v2.2</span>
+          <span>Windows 10 &amp; 11 (64-bit)</span>
         </div>
-        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-navy dark:text-white leading-tight">
-          Analisis Keberlanjutan <span class="text-brand-teal dark:text-teal-400">RAPFISH-MDS</span> Tanpa Error Add-in Excel
+        <h1 data-i18n="hero_title" class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-navy dark:text-white leading-tight">
+          Perangkat Lunak Analisis <span class="text-brand-teal dark:text-teal-400">Riset &amp; Kebijakan</span> Tanpa Error Makro Excel
         </h1>
-        <p class="text-slate-600 dark:text-slate-300 text-base sm:text-lg leading-relaxed">
-          Program desktop mandiri (<em>standalone</em>) untuk <strong>Windows 10 &amp; Windows 11 (64-bit)</strong>. Metodologi terjamin dan transparan, simulasi Monte Carlo stabil, grafik resolusi jurnal hingga 600 DPI, serta ekspor draf laporan Word otomatis.
+        <p data-i18n="hero_desc" class="text-slate-600 dark:text-slate-300 text-base sm:text-lg leading-relaxed">
+          Ekosistem aplikasi desktop mandiri (<em>standalone</em>) dengan metodologi transparan, validasi numerik ketat, grafik resolusi publikasi hingga 600 DPI, serta laporan otomatis.
         </p>
         <div class="flex flex-wrap gap-3 pt-1">
-          <a href="#lisensi" class="bg-brand-shopee hover:opacity-95 text-white font-semibold px-6 py-3.5 rounded-xl shadow-md transition flex items-center gap-2">
-            <span>Lihat Paket Lisensi</span>
+          <a href="#katalog" class="bg-brand-cta hover:opacity-95 text-white font-semibold px-6 py-3.5 rounded-xl shadow-md transition flex items-center gap-2">
+            <span data-i18n="hero_btn_primary">Jelajahi Katalog Produk</span>
             <span aria-hidden="true">→</span>
           </a>
-          <a href="#perbandingan" class="bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800 text-brand-navy dark:text-slate-100 border border-slate-300 dark:border-slate-700 font-semibold px-6 py-3.5 rounded-xl transition">
-            Bandingkan Standard vs Pro
-          </a>
+          <button type="button" onclick="selectProduct('sustainmds', true)" data-i18n="hero_btn_secondary"
+            class="bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800 text-brand-navy dark:text-slate-100 border border-slate-300 dark:border-slate-700 font-semibold px-6 py-3.5 rounded-xl transition">
+            Detail SustainMDS v1.0
+          </button>
         </div>
         <div class="pt-2 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-slate-500 dark:text-slate-400 font-medium">
-          <span>✓ Windows 10 &amp; 11 (64-bit)</span>
-          <span>✓ Lisensi Perpetual (Sekali Bayar)</span>
-          <span>✓ Non-Black-Box &amp; Audit Diagnostik</span>
+          <span data-i18n="hero_check_1">✓ Standalone Windows 10/11</span>
+          <span data-i18n="hero_check_2">✓ Lisensi Perpetual (Sekali Bayar)</span>
+          <span data-i18n="hero_check_3">✓ Non-Black-Box &amp; Audit Diagnostik</span>
         </div>
       </div>
 
-      <!-- HERO IMAGE SLOT -->
+      <!-- HERO IMAGE SLOT (SustainMDS Active Preview) -->
       <div class="lg:col-span-6">
         <div class="bg-white dark:bg-slate-900 p-3 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-xl">
-          <div class="flex items-center gap-1.5 pb-2.5 px-1 border-b border-slate-100 dark:border-slate-800">
-            <span class="w-2.5 h-2.5 rounded-full bg-rose-400"></span>
-            <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
-            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
-            <span class="ml-2 text-xs text-slate-400 font-mono">SustainMDS Analyzer Desktop v1.0</span>
+          <div class="flex items-center justify-between pb-2.5 px-1 border-b border-slate-100 dark:border-slate-800">
+            <div class="flex items-center gap-1.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-rose-400"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+              <span class="ml-2 text-xs text-slate-400 font-mono">SustainMDS Analyzer Desktop v1.0</span>
+            </div>
+            <span data-i18n="badge_avail_short" class="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">Rilis</span>
           </div>
           <img
             data-img="heroPreview"
@@ -245,425 +333,601 @@
     </div>
   </section>
 
-  <!-- KEUNGGULAN & METODOLOGI -->
-  <section id="keunggulan" class="py-16 bg-white dark:bg-slate-900 border-y border-slate-200 dark:border-slate-800 px-4 sm:px-6">
-    <div class="max-w-6xl mx-auto">
-      <div class="text-center max-w-2xl mx-auto mb-12">
-        <h2 class="text-2xl sm:text-3xl font-bold text-brand-navy dark:text-white">Dirancang untuk Kebutuhan Riset &amp; Publikasi Ilmiah</h2>
-        <p class="text-slate-600 dark:text-slate-300 mt-3 text-sm sm:text-base">
-          Mengatasi kendala kompatibilitas <em>Add-in</em> makro Excel lawas sekaligus menjaga akuntabilitas metodologi di hadapan penguji dan <em>reviewer</em> jurnal.
-        </p>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="p-6 rounded-2xl bg-brand-surface dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
-          <div class="w-10 h-10 rounded-lg bg-teal-100 dark:bg-teal-900/50 text-brand-teal dark:text-teal-300 flex items-center justify-center font-bold mb-4">01</div>
-          <h3 class="font-bold text-lg text-brand-navy dark:text-white mb-2">Standalone Desktop App</h3>
-          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-            Berjalan langsung di Windows 10/11 64-bit tanpa menginstal makro Add-in ke dalam Excel. Excel hanya dipakai untuk mengisi template input data yang bersih.
-          </p>
-        </div>
-
-        <div class="p-6 rounded-2xl bg-brand-surface dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
-          <div class="w-10 h-10 rounded-lg bg-teal-100 dark:bg-teal-900/50 text-brand-teal dark:text-teal-300 flex items-center justify-center font-bold mb-4">02</div>
-          <h3 class="font-bold text-lg text-brand-navy dark:text-white mb-2">Metodologi Transparan</h3>
-          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-            Mengacu pada kerangka RAPFISH-MDS standar internasional (Kavanagh &amp; Pitcher). Menyajikan diagnostik <em>Normalized Stress</em>, <em>R²</em>, sensitivitas <em>Leverage</em>, dan log parameter secara terbuka.
-          </p>
-        </div>
-
-        <div class="p-6 rounded-2xl bg-brand-surface dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
-          <div class="w-10 h-10 rounded-lg bg-teal-100 dark:bg-teal-900/50 text-brand-teal dark:text-teal-300 flex items-center justify-center font-bold mb-4">03</div>
-          <h3 class="font-bold text-lg text-brand-navy dark:text-white mb-2">Grafik 600 DPI &amp; Draf DOCX</h3>
-          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-            Tidak perlu tangkap layar (<em>screenshot</em>) manual yang pecah. Ekspor grafik siap cetak hingga 600 DPI dan draf laporan terstruktur dalam format Microsoft Word (.docx).
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- GALERI PRATINJAU OUTPUT (6 KARTU: 2 BARIS X 3 KOLOM) -->
-  <section id="galeri" class="py-16 px-4 sm:px-6">
-    <div class="max-w-6xl mx-auto">
-      <div class="text-center max-w-2xl mx-auto mb-12">
-        <h2 class="text-2xl sm:text-3xl font-bold text-brand-navy dark:text-white">Pratinjau Output Analisis</h2>
-        <p class="text-slate-600 dark:text-slate-300 mt-2 text-sm sm:text-base">
-          Seluruh grafik, matriks evaluasi, dan dokumen laporan ter-generate otomatis dalam satu paket terorganisir.
-        </p>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-6">
-        <!-- Kartu 1 -->
-        <figure class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
-          <img data-img="gallery1" alt="Grafik Ordinasi MDS dan Diagram Layang-layang" class="w-full aspect-[4/3] object-cover bg-slate-100 dark:bg-slate-800" />
-          <figcaption class="p-4">
-            <h4 class="font-bold text-brand-navy dark:text-white text-sm">1. Grafik Ordinasi &amp; Kite Diagram</h4>
-            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Visualisasi indeks keberlanjutan per dimensi dan multidimensi beresolusi tinggi.</p>
-          </figcaption>
-        </figure>
-
-        <!-- Kartu 2 -->
-        <figure class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
-          <img data-img="gallery2" alt="Analisis Sensitivitas Leverage dan Monte Carlo" class="w-full aspect-[4/3] object-cover bg-slate-100 dark:bg-slate-800" />
-          <figcaption class="p-4">
-            <h4 class="font-bold text-brand-navy dark:text-white text-sm">2. Analisis Leverage &amp; Monte Carlo</h4>
-            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Identifikasi atribut paling sensitif serta uji stabilitas skor hingga 500 iterasi.</p>
-          </figcaption>
-        </figure>
-
-        <!-- Kartu 3 -->
-        <figure class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
-          <img data-img="gallery3" alt="Ekspor Draf Laporan Word DOCX Otomatis" class="w-full aspect-[4/3] object-cover bg-slate-100 dark:bg-slate-800" />
-          <figcaption class="p-4">
-            <h4 class="font-bold text-brand-navy dark:text-white text-sm">3. Draf Laporan Word (.docx)</h4>
-            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Narasi interpretasi, rumus, tabel hasil, dan daftar pustaka otomatis (Edisi Pro).</p>
-          </figcaption>
-        </figure>
-
-        <!-- Kartu 4 -->
-        <figure class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
-          <img data-img="gallery4" alt="Grafik Kuadran Prospektif dan Matriks Stabilitas" class="w-full aspect-[4/3] object-cover bg-slate-100 dark:bg-slate-800" />
-          <figcaption class="p-4">
-            <h4 class="font-bold text-brand-navy dark:text-white text-sm">4. Grafik Kuadran &amp; Stabilitas</h4>
-            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Pemetaan kuadran prioritas kebijakan dan matriks scatter stabilitas dimensi.</p>
-          </figcaption>
-        </figure>
-
-        <!-- Kartu 5 -->
-        <figure class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
-          <img data-img="gallery5" alt="Visualisasi Distribusi Monte Carlo dan Analisis Multivariat PCA" class="w-full aspect-[4/3] object-cover bg-slate-100 dark:bg-slate-800" />
-          <figcaption class="p-4">
-            <h4 class="font-bold text-brand-navy dark:text-white text-sm">5. Distribusi MC &amp; Multivariat PCA</h4>
-            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Boxplot, violin plot sebaran Monte Carlo, heatmap, serta biplot PCA komplementer.</p>
-          </figcaption>
-        </figure>
-
-        <!-- Kartu 6 -->
-        <figure class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
-          <img data-img="gallery6" alt="Workbook Laporan Excel Lengkap" class="w-full aspect-[4/3] object-cover bg-slate-100 dark:bg-slate-800" />
-          <figcaption class="p-4">
-            <h4 class="font-bold text-brand-navy dark:text-white text-sm">6. Workbook Laporan Excel (.xlsx)</h4>
-            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Hingga 48 sheet tabel terstruktur siap olah (data, koordinat MDS, MC, &amp; audit).</p>
-          </figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- PILIHAN LISENSI & CHECKOUT SHOPEE -->
-  <section id="lisensi" class="py-16 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-4 sm:px-6">
+  <!-- =====================================================================
+       3. KATALOG PRODUK STATKITLAB (SUSTAINMDS & ACTORMAP)
+       ===================================================================== -->
+  <section id="katalog" class="py-16 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-4 sm:px-6">
     <div class="max-w-5xl mx-auto">
-      <div class="text-center max-w-2xl mx-auto mb-12">
-        <h2 class="text-2xl sm:text-3xl font-bold text-brand-navy dark:text-white">Pilih Edisi Lisensi Perpetual</h2>
-        <p class="text-slate-600 dark:text-slate-300 mt-2 text-sm sm:text-base">
-          Sekali bayar untuk pemakaian jangka panjang pada 1 perangkat aktif. Checkout aman melalui toko resmi StatKitLab di Shopee.
-        </p>
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span data-i18n="cat_eyebrow" class="text-xs font-bold uppercase tracking-wider text-brand-teal dark:text-teal-300">Lini Perangkat Lunak</span>
+          <h2 data-i18n="cat_title" class="text-2xl sm:text-3xl font-bold text-brand-navy dark:text-white mt-1">Katalog Produk StatKitLab</h2>
+          <p data-i18n="cat_desc" class="text-slate-600 dark:text-slate-300 mt-2 text-sm sm:text-base max-w-2xl">
+            Pilih perangkat lunak sesuai kebutuhan metode penelitian Anda untuk melihat rincian fitur, keluaran analisis, dan paket lisensi.
+          </p>
+        </div>
+
+        <!-- Filter Status Katalog -->
+        <div class="inline-flex p-1 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 self-start">
+          <button type="button" data-filter="all" data-i18n="cat_filter_all"
+            class="catalog-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-brand-teal text-white shadow-sm transition">
+            Semua (2)
+          </button>
+          <button type="button" data-filter="available" data-i18n="cat_filter_avail"
+            class="catalog-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-brand-navy dark:hover:text-white transition">
+            Tersedia (1)
+          </button>
+          <button type="button" data-filter="upcoming" data-i18n="cat_filter_soon"
+            class="catalog-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-brand-navy dark:hover:text-white transition">
+            Coming Soon (1)
+          </button>
+        </div>
       </div>
 
-      <div class="grid md:grid-cols-2 gap-8 items-stretch">
-        <!-- STANDARD CARD -->
-        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-brand-surface dark:bg-slate-950 p-7 flex flex-col justify-between">
+      <div class="grid md:grid-cols-2 gap-7">
+        <!-- KARTU PRODUK 1: SUSTAINMDS ANALYZER -->
+        <article data-status="available" class="catalog-card rounded-2xl border-2 border-brand-teal bg-brand-surface dark:bg-slate-950 p-6 sm:p-7 flex flex-col justify-between shadow-md">
           <div>
-            <div class="flex items-center justify-between mb-3">
-              <span class="text-xs font-bold uppercase tracking-wider text-brand-teal dark:text-teal-300 bg-teal-50 dark:bg-teal-950/80 px-3 py-1 rounded-full">Standard Edition</span>
-              <span class="text-xs text-slate-500 dark:text-slate-400">Perpetual • 1 PC</span>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span data-i18n="cat_badge_avail" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                Tersedia • v1.0
+              </span>
+              <span class="text-xs font-mono font-semibold text-brand-teal dark:text-teal-400">RAPFISH-MDS</span>
             </div>
-            <h3 class="text-2xl font-extrabold text-brand-navy dark:text-white">Standard License</h3>
-            <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">Cocok untuk skripsi, tugas akhir, laporan evaluasi dasar, dan analisis keberlanjutan reguler.</p>
-
-            <ul class="mt-6 space-y-3 text-sm text-slate-700 dark:text-slate-300 border-t border-slate-200 dark:border-slate-800 pt-6">
-              <li>✓ Masa berlaku <strong>Perpetual (Sekali bayar)</strong></li>
-              <li>✓ Simulasi Monte Carlo: <strong>2 – 100 iterasi</strong></li>
-              <li>✓ Parameter Noise: <strong>Tetap (0,10)</strong></li>
-              <li>✓ Resolusi ekspor grafik: <strong>150 / 200 DPI (22 Grafik PNG)</strong></li>
-              <li>✓ Laporan Excel <strong>25 Sheet</strong> &amp; arsip paket ZIP otomatis</li>
-              <li class="text-slate-400 dark:text-slate-600">✕ Ekspor draf laporan Word (.docx) otomatis</li>
-              <li class="text-slate-400 dark:text-slate-600">✕ Grafik kuadran, multivariat &amp; noise fleksibel</li>
-            </ul>
+            <h3 class="text-xl font-extrabold text-brand-navy dark:text-white">SustainMDS Analyzer Desktop</h3>
+            <p data-i18n="cat_mds_desc" class="text-sm text-slate-600 dark:text-slate-400 mt-2.5 leading-relaxed">
+              Aplikasi desktop analisis keberlanjutan multidimensi berbasis metode <strong>RAPFISH-MDS</strong> (Kavanagh &amp; Pitcher). Dilengkapi ordinasi SMACOF, analisis sensitivitas <em>Leverage</em>, simulasi Monte Carlo hingga 500x, grafik 600 DPI, serta ekspor draf laporan Word (.docx).
+            </p>
+            <div class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-800 grid grid-cols-2 gap-2 text-xs text-slate-600 dark:text-slate-400">
+              <div data-i18n="cat_mds_ed">• Edisi: Standard &amp; Pro</div>
+              <div data-i18n="cat_os">• OS: Windows 10/11 64-bit</div>
+            </div>
           </div>
 
-          <div class="mt-8 pt-4">
-            <a data-link="shopeeStandardUrl" data-ga-plan="Standard Edition" target="_blank" rel="noopener noreferrer"
-               class="w-full block text-center bg-brand-navy hover:bg-slate-800 dark:bg-slate-800 dark:hover:bg-slate-700 text-white font-semibold py-3.5 px-5 rounded-xl transition shadow-sm">
-              Beli Standard di Shopee
+          <div class="mt-6 flex flex-wrap items-center gap-2.5">
+            <button type="button" onclick="selectProduct('sustainmds', true)" data-i18n="cat_btn_detail"
+              class="flex-1 bg-brand-teal hover:bg-brand-dark text-white text-xs font-bold py-3 px-4 rounded-xl transition shadow-sm">
+              Lihat Detail &amp; Lisensi
+            </button>
+            <a data-link="proUrl" data-ga-plan="Catalog SustainMDS Direct" target="_blank" rel="noopener noreferrer" data-i18n="cat_btn_buy"
+              class="bg-brand-cta hover:opacity-95 text-white text-xs font-bold py-3 px-5 rounded-xl transition">
+              Beli →
             </a>
           </div>
-        </div>
+        </article>
 
-        <!-- PROFESSIONAL CARD -->
-        <div class="rounded-2xl border-2 border-brand-teal bg-white dark:bg-slate-950 p-7 flex flex-col justify-between shadow-lg relative">
-          <div class="absolute -top-3.5 right-6 bg-brand-teal text-white text-xs font-bold px-3 py-1 rounded-full shadow">
-            REKOMENDASI TESIS &amp; JURNAL
-          </div>
+        <!-- KARTU PRODUK 2: ACTORMAP (COMING SOON, PENDEKATAN MACTOR, TANPA GAMBAR PREVIEW) -->
+        <article data-status="upcoming" class="catalog-card rounded-2xl border border-slate-200 dark:border-slate-800 bg-brand-surface dark:bg-slate-950 p-6 sm:p-7 flex flex-col justify-between shadow-sm">
           <div>
-            <div class="flex items-center justify-between mb-3">
-              <span class="text-xs font-bold uppercase tracking-wider text-brand-teal dark:text-teal-300 bg-teal-50 dark:bg-teal-950/80 px-3 py-1 rounded-full">Pro Edition v1.0</span>
-              <span class="text-xs text-slate-500 dark:text-slate-400">Perpetual • 1 PC</span>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span data-i18n="cat_badge_soon" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800 dark:bg-amber-950/80 dark:text-amber-300">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
+                Coming Soon • v1.0
+              </span>
+              <span class="text-xs font-mono font-semibold text-slate-500 dark:text-slate-400">MACTOR</span>
             </div>
-            <h3 class="text-2xl font-extrabold text-brand-navy dark:text-white">Professional License</h3>
-            <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">Edisi lengkap untuk tesis, disertasi, kajian kebijakan, dan publikasi jurnal ilmiah bereputasi.</p>
-
-            <ul class="mt-6 space-y-3 text-sm text-slate-700 dark:text-slate-300 border-t border-slate-200 dark:border-slate-800 pt-6">
-              <li>✓ Masa berlaku <strong>Perpetual (Sekali bayar)</strong></li>
-              <li>✓ Simulasi Monte Carlo: <strong>2 – 500 iterasi</strong></li>
-              <li>✓ Parameter Noise: <strong>Fleksibel (0,05 – 0,20) + uji multi-SD</strong></li>
-              <li>✓ Resolusi grafik jurnal: <strong>300 / 600 DPI (49 Grafik PNG)</strong></li>
-              <li>✓ <strong>Auto-generate Draf Laporan Word (.docx)</strong> lengkap</li>
-              <li>✓ Laporan Excel <strong>48 Sheet</strong>, Grafik Kuadran, Shepard &amp; PCA</li>
-              <li>✓ Dapat memilih mode profil Standard maupun Professional</li>
-            </ul>
+            <h3 class="text-xl font-extrabold text-brand-navy dark:text-white">ActorMap Desktop</h3>
+            <p data-i18n="cat_act_desc" class="text-sm text-slate-600 dark:text-slate-400 mt-2.5 leading-relaxed">
+              Perangkat lunak analisis pemangku kepentingan (<em>stakeholder analysis</em>) menggunakan pendekatan prospektif <strong>MACTOR</strong> (Michel Godet): perhitungan matriks pengaruh langsung/tidak langsung (MDI/MDII), koefisien daya saing (<em>R<sub>i</sub></em>), konvergensi aliansi (3CAA), divergensi konflik (3DAA), serta pemetaan kuadran.
+            </p>
+            <div class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-800 grid grid-cols-2 gap-2 text-xs text-slate-600 dark:text-slate-400">
+              <div data-i18n="cat_act_ed">• Rilis: Single Edition</div>
+              <div data-i18n="cat_os">• OS: Windows 10/11 64-bit</div>
+            </div>
           </div>
 
-          <div class="mt-8 pt-4">
-            <a data-link="shopeeProUrl" data-ga-plan="Professional Edition" target="_blank" rel="noopener noreferrer"
-               class="w-full block text-center bg-brand-shopee hover:opacity-95 text-white font-semibold py-3.5 px-5 rounded-xl transition shadow-md">
-              Beli Professional di Shopee
-            </a>
+          <div class="mt-6">
+            <button type="button" onclick="selectProduct('actormap', true)" data-i18n="cat_btn_detail_act"
+              class="w-full bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-brand-navy dark:text-white border border-slate-300 dark:border-slate-700 text-xs font-bold py-3 px-4 rounded-xl transition">
+              Lihat Rincian Metodologi &amp; Fitur
+            </button>
           </div>
-        </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- TABEL PERBANDINGAN FITUR & OUTPUT LENGKAP -->
-  <section id="perbandingan" class="py-14 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-4 sm:px-6">
-    <div class="max-w-5xl mx-auto">
-      <div class="rounded-2xl overflow-hidden border border-slate-300 dark:border-slate-700 shadow-lg bg-white dark:bg-slate-950">
-        <!-- Header Banner Tabel -->
-        <div class="bg-[#083D44] text-white px-6 py-5 flex flex-col sm:flex-row sm:items-center gap-4">
-          <img data-img="logo" alt="StatKitLab" class="w-11 h-11 rounded-xl bg-brand-teal object-cover shrink-0 shadow" />
-          <div>
-            <h3 class="text-xl sm:text-2xl font-extrabold tracking-tight">Perbandingan Fitur &amp; Output SustainMDS Analyzer</h3>
-            <p class="text-xs sm:text-sm text-teal-100 mt-0.5">Metodologi RAPFISH-MDS (Pendekatan RAPFISH Excel) • Perbandingan Edisi Standard vs Pro</p>
+  <!-- =====================================================================
+       4. BAGIAN DETAIL PRODUK DINAMIS (PRODUCT DETAIL SWITCHER)
+       ===================================================================== -->
+  <section id="detail-produk" class="py-16 bg-brand-surface dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto">
+
+      <!-- Bilah Tab Pemilih Produk -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-8 border-b border-slate-200 dark:border-slate-800">
+        <div>
+          <span data-i18n="det_eyebrow" class="text-xs font-bold uppercase tracking-wider text-brand-teal dark:text-teal-300">Spesifikasi &amp; Paket Lisensi</span>
+          <h2 data-i18n="det_title" class="text-2xl sm:text-3xl font-bold text-brand-navy dark:text-white mt-1">Detail Perangkat Lunak</h2>
+        </div>
+
+        <div role="tablist" class="inline-flex p-1.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm self-start">
+          <button id="tab-sustainmds" type="button" role="tab" aria-selected="true" onclick="selectProduct('sustainmds', false)"
+            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-brand-teal text-white shadow-sm transition flex items-center gap-2">
+            <span>SustainMDS Analyzer</span>
+            <span class="w-2 h-2 rounded-full bg-emerald-300"></span>
+          </button>
+          <button id="tab-actormap" type="button" role="tab" aria-selected="false" onclick="selectProduct('actormap', false)"
+            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-600 dark:text-slate-300 hover:text-brand-navy dark:hover:text-white transition flex items-center gap-2">
+            <span>ActorMap</span>
+            <span data-i18n="badge_soon_short" class="text-[10px] px-1.5 py-0.5 rounded bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300">Segera</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- PANEL 1: DETAIL SUSTAINMDS ANALYZER -->
+      <div id="panel-sustainmds" class="pt-10 space-y-16">
+
+        <!-- 1A. Keunggulan SustainMDS -->
+        <div>
+          <div class="max-w-2xl mb-8">
+            <h3 data-i18n="feat_title" class="text-xl sm:text-2xl font-bold text-brand-navy dark:text-white">Keunggulan SustainMDS Analyzer v1.0</h3>
+            <p data-i18n="feat_sub" class="text-slate-600 dark:text-slate-300 mt-2 text-sm sm:text-base">
+              Mengatasi kendala kompatibilitas <em>Add-in</em> makro Excel lawas sekaligus menjaga akuntabilitas metodologi di hadapan penguji dan <em>reviewer</em> jurnal.
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-6">
+            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <div class="w-10 h-10 rounded-lg bg-teal-100 dark:bg-teal-900/50 text-brand-teal dark:text-teal-300 flex items-center justify-center font-bold mb-4">01</div>
+              <h4 data-i18n="feat_1_title" class="font-bold text-lg text-brand-navy dark:text-white mb-2">Standalone Desktop App</h4>
+              <p data-i18n="feat_1_desc" class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                Berjalan langsung di Windows 10/11 64-bit tanpa menginstal makro Add-in ke dalam Excel. Excel hanya dipakai untuk mengisi template input data yang bersih.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <div class="w-10 h-10 rounded-lg bg-teal-100 dark:bg-teal-900/50 text-brand-teal dark:text-teal-300 flex items-center justify-center font-bold mb-4">02</div>
+              <h4 data-i18n="feat_2_title" class="font-bold text-lg text-brand-navy dark:text-white mb-2">Metodologi Transparan</h4>
+              <p data-i18n="feat_2_desc" class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                Mengacu pada kerangka RAPFISH-MDS standar internasional (Kavanagh &amp; Pitcher). Menyajikan diagnostik <em>Normalized Stress</em>, <em>R²</em>, sensitivitas <em>Leverage</em>, dan log parameter secara terbuka.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <div class="w-10 h-10 rounded-lg bg-teal-100 dark:bg-teal-900/50 text-brand-teal dark:text-teal-300 flex items-center justify-center font-bold mb-4">03</div>
+              <h4 data-i18n="feat_3_title" class="font-bold text-lg text-brand-navy dark:text-white mb-2">Grafik 600 DPI &amp; Draf DOCX</h4>
+              <p data-i18n="feat_3_desc" class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                Tidak perlu tangkap layar (<em>screenshot</em>) manual yang pecah. Ekspor grafik siap cetak hingga 600 DPI dan draf laporan terstruktur dalam format Microsoft Word (.docx).
+              </p>
+            </div>
           </div>
         </div>
 
-        <!-- Tabel Komparasi Responsif -->
-        <div class="overflow-x-auto">
-          <table class="w-full text-sm border-collapse min-w-[680px]">
-            <thead>
-              <tr class="text-white font-bold text-center">
-                <th class="bg-[#2C3E50] py-3.5 px-4 text-left w-[30%] border-r border-slate-600">Aspek / Jenis Output</th>
-                <th class="bg-[#2E7D87] py-3.5 px-4 w-[35%] border-r border-teal-600">STANDARD EDITION</th>
-                <th class="bg-[#B86228] py-3.5 px-4 w-[35%]">PRO EDITION (Jurnal &amp; Tesis)</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-slate-200 dark:divide-slate-800 text-slate-800 dark:text-slate-200">
+        <!-- 1B. Galeri Pratinjau Output SustainMDS -->
+        <div>
+          <div class="max-w-2xl mb-8">
+            <h3 data-i18n="gal_title" class="text-xl sm:text-2xl font-bold text-brand-navy dark:text-white">Pratinjau Output Analisis SustainMDS</h3>
+            <p data-i18n="gal_sub" class="text-slate-600 dark:text-slate-300 mt-2 text-sm sm:text-base">
+              Seluruh grafik, matriks evaluasi, dan dokumen laporan ter-generate otomatis dalam satu paket terorganisir.
+            </p>
+          </div>
 
-              <!-- KATEGORI 1 -->
-              <tr>
-                <td colspan="3" class="bg-[#5A6C7D] dark:bg-slate-800 text-white font-bold text-xs tracking-wider uppercase py-2 px-4">
-                  Metodologi &amp; Parameter Komputasi
-                </td>
-              </tr>
-              <tr>
-                <td class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Basis Metodologi</td>
-                <td colspan="2" class="bg-[#EBF4F6] dark:bg-slate-900/70 text-center py-3 px-4 font-medium">
-                  Pendekatan RAPFISH Excel (Ordinasi MDS, Leverage &amp; Monte Carlo)
-                </td>
-              </tr>
-              <tr>
-                <td class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Hasil Utama (Indeks, Stress, R²)</td>
-                <td colspan="2" class="bg-white dark:bg-slate-950 text-center py-3 px-4 font-medium">
-                  Identik 100% (algoritma SMACOF &amp; anchor sama)
-                </td>
-              </tr>
-              <tr>
-                <td class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Iterasi Monte Carlo (MC)</td>
-                <td class="bg-[#EBF4F6] dark:bg-slate-900/70 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800">2 – 100 Iterasi</td>
-                <td class="bg-[#FDF4EC] dark:bg-amber-950/20 text-center py-3 px-4 font-semibold text-amber-900 dark:text-amber-300">2 – 500 Iterasi</td>
-              </tr>
-              <tr>
-                <td class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Parameter Noise MC</td>
-                <td class="bg-white dark:bg-slate-950 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800">Tetap (0,10)</td>
-                <td class="bg-white dark:bg-slate-950 text-center py-3 px-4 font-semibold text-amber-900 dark:text-amber-300">Fleksibel (0,05 – 0,20) + uji multi-SD</td>
-              </tr>
-              <tr>
-                <td class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Mode Profil &amp; Validasi Internal</td>
-                <td class="bg-[#EBF4F6] dark:bg-slate-900/70 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800">
-                  Profil Standard<br><span class="text-xs text-slate-600 dark:text-slate-400">(32/32 pemeriksaan lulus)</span>
-                </td>
-                <td class="bg-[#FDF4EC] dark:bg-amber-950/20 text-center py-3 px-4 font-semibold text-amber-900 dark:text-amber-300">
-                  Pilih Profil Standard/Pro<br><span class="text-xs font-normal text-slate-700 dark:text-slate-300">(75/75 pemeriksaan lulus)</span>
-                </td>
-              </tr>
+          <div class="grid md:grid-cols-3 gap-6">
+            <figure class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
+              <img data-img="gallery1" alt="Grafik Ordinasi MDS dan Diagram Layang-layang" class="w-full aspect-[4/3] object-cover bg-slate-100 dark:bg-slate-800" />
+              <figcaption class="p-4">
+                <h4 data-i18n="gal_1_title" class="font-bold text-brand-navy dark:text-white text-sm">1. Grafik Ordinasi &amp; Kite Diagram</h4>
+                <p data-i18n="gal_1_desc" class="text-xs text-slate-500 dark:text-slate-400 mt-1">Visualisasi indeks keberlanjutan per dimensi dan multidimensi beresolusi tinggi.</p>
+              </figcaption>
+            </figure>
 
-              <!-- KATEGORI 2 -->
-              <tr>
-                <td colspan="3" class="bg-[#5A6C7D] dark:bg-slate-800 text-white font-bold text-xs tracking-wider uppercase py-2 px-4">
-                  Output Dokumen &amp; Data
-                </td>
-              </tr>
-              <tr>
-                <td class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">File Arsip Utama</td>
-                <td colspan="2" class="bg-white dark:bg-slate-950 text-center py-3 px-4 font-medium">
-                  Paket ZIP terstruktur otomatis
-                </td>
-              </tr>
-              <tr>
-                <td class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Laporan Excel (.xlsx)</td>
-                <td class="bg-[#EBF4F6] dark:bg-slate-900/70 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800">
-                  <strong>25 Sheet</strong> (Data, Indeks MDS, MC &amp; Leverage dasar)
-                </td>
-                <td class="bg-[#FDF4EC] dark:bg-amber-950/20 text-center py-3 px-4 font-semibold text-amber-900 dark:text-amber-300">
-                  <strong>48 Sheet</strong> (+23 sheet: Kuadran, Uji Sensitivitas &amp; PCA)
-                </td>
-              </tr>
-              <tr>
-                <td class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Laporan Otomatis Word (.docx)</td>
-                <td class="bg-white dark:bg-slate-950 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800 text-slate-400">Tidak tersedia</td>
-                <td class="bg-white dark:bg-slate-950 text-center py-3 px-4 font-semibold text-amber-900 dark:text-amber-300">
-                  Tersedia (Rumus, tabel hasil &amp; daftar pustaka)
-                </td>
-              </tr>
-              <tr>
-                <td class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Laporan Audit &amp; Panduan</td>
-                <td class="bg-[#EBF4F6] dark:bg-slate-900/70 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800">
-                  Audit dasar &amp; narasi interpretasi teks
-                </td>
-                <td class="bg-[#FDF4EC] dark:bg-amber-950/20 text-center py-3 px-4 font-semibold text-amber-900 dark:text-amber-300">
-                  Audit lengkap + Checklist Output Kuadran
-                </td>
-              </tr>
+            <figure class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
+              <img data-img="gallery2" alt="Analisis Sensitivitas Leverage dan Monte Carlo" class="w-full aspect-[4/3] object-cover bg-slate-100 dark:bg-slate-800" />
+              <figcaption class="p-4">
+                <h4 data-i18n="gal_2_title" class="font-bold text-brand-navy dark:text-white text-sm">2. Analisis Leverage &amp; Monte Carlo</h4>
+                <p data-i18n="gal_2_desc" class="text-xs text-slate-500 dark:text-slate-400 mt-1">Identifikasi atribut paling sensitif serta uji stabilitas skor hingga 500 iterasi.</p>
+              </figcaption>
+            </figure>
 
-              <!-- KATEGORI 3 -->
-              <tr>
-                <td colspan="3" class="bg-[#5A6C7D] dark:bg-slate-800 text-white font-bold text-xs tracking-wider uppercase py-2 px-4">
-                  Output Grafik &amp; Visualisasi
-                </td>
-              </tr>
-              <tr>
-                <td class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Resolusi Gambar (PNG)</td>
-                <td class="bg-white dark:bg-slate-950 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800">150 / 200 DPI</td>
-                <td class="bg-white dark:bg-slate-950 text-center py-3 px-4 font-semibold text-amber-900 dark:text-amber-300">300 / 600 DPI (Standar cetak &amp; jurnal)</td>
-              </tr>
-              <tr>
-                <td class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Total Grafik Visualisasi</td>
-                <td class="bg-[#EBF4F6] dark:bg-slate-900/70 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800 font-semibold">22 Grafik PNG</td>
-                <td class="bg-[#FDF4EC] dark:bg-amber-950/20 text-center py-3 px-4 font-bold text-amber-900 dark:text-amber-300">49 Grafik PNG (+27 grafik eksklusif)</td>
-              </tr>
-              <tr>
-                <td class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Grafik Indeks &amp; Radar</td>
-                <td colspan="2" class="bg-white dark:bg-slate-950 text-center py-3 px-4 font-medium">
-                  4 Grafik Batang Indeks + 1 Grafik Radar (Kite Diagram)
-                </td>
-              </tr>
-              <tr>
-                <td class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Grafik MDS &amp; Goodness-of-Fit</td>
-                <td class="bg-[#EBF4F6] dark:bg-slate-900/70 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800">
-                  <strong>6 Grafik</strong> (Peta Ordinasi 2D, Stress, R²)
-                </td>
-                <td class="bg-[#FDF4EC] dark:bg-amber-950/20 text-center py-3 px-4 font-semibold text-amber-900 dark:text-amber-300">
-                  <strong>14 Grafik</strong> (+5 Shepard Diagram &amp; Residual Stress)
-                </td>
-              </tr>
-              <tr>
-                <td class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Grafik Leverage &amp; Kuadran</td>
-                <td class="bg-white dark:bg-slate-950 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800">
-                  <strong>6 Grafik</strong> Batang Leverage per dimensi &amp; gabungan
-                </td>
-                <td class="bg-white dark:bg-slate-950 text-center py-3 px-4 font-semibold text-amber-900 dark:text-amber-300">
-                  <strong>21 Grafik</strong> (+10 Matriks/Scatter Kuadran &amp; Stabilitas)
-                </td>
-              </tr>
-              <tr>
-                <td class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Grafik MC &amp; Multivariat</td>
-                <td class="bg-[#EBF4F6] dark:bg-slate-900/70 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800">
-                  <strong>2 Grafik</strong> Monte Carlo dasar
-                </td>
-                <td class="bg-[#FDF4EC] dark:bg-amber-950/20 text-center py-3 px-4 font-semibold text-amber-900 dark:text-amber-300">
-                  <strong>9 Grafik</strong> (+Boxplot MC, Heatmap, Violin &amp; PCA)
-                </td>
-              </tr>
+            <figure class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
+              <img data-img="gallery3" alt="Ekspor Draf Laporan Word DOCX Otomatis" class="w-full aspect-[4/3] object-cover bg-slate-100 dark:bg-slate-800" />
+              <figcaption class="p-4">
+                <h4 data-i18n="gal_3_title" class="font-bold text-brand-navy dark:text-white text-sm">3. Draf Laporan Word (.docx)</h4>
+                <p data-i18n="gal_3_desc" class="text-xs text-slate-500 dark:text-slate-400 mt-1">Narasi interpretasi, rumus, tabel hasil, dan daftar pustaka otomatis (Edisi Pro).</p>
+              </figcaption>
+            </figure>
 
-              <!-- KATEGORI 4 -->
-              <tr>
-                <td colspan="3" class="bg-[#5A6C7D] dark:bg-slate-800 text-white font-bold text-xs tracking-wider uppercase py-2 px-4">
-                  Rekomendasi Penggunaan
-                </td>
-              </tr>
-              <tr>
-                <td class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3.5 px-4 border-r border-slate-500 dark:border-slate-800">Target Pengguna Ideal</td>
-                <td class="bg-white dark:bg-slate-950 text-center py-3.5 px-4 border-r border-slate-200 dark:border-slate-800 font-medium">
-                  Skripsi, Tugas Akhir, &amp; Analisis Dasar
-                </td>
-                <td class="bg-[#FDF4EC] dark:bg-amber-950/20 text-center py-3.5 px-4 font-bold text-amber-900 dark:text-amber-300">
-                  Tesis, Disertasi, Kajian Kebijakan, &amp; Jurnal
-                </td>
-              </tr>
-            </tbody>
-          </table>
+            <figure class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
+              <img data-img="gallery4" alt="Grafik Kuadran Prospektif dan Matriks Stabilitas" class="w-full aspect-[4/3] object-cover bg-slate-100 dark:bg-slate-800" />
+              <figcaption class="p-4">
+                <h4 data-i18n="gal_4_title" class="font-bold text-brand-navy dark:text-white text-sm">4. Grafik Kuadran &amp; Stabilitas</h4>
+                <p data-i18n="gal_4_desc" class="text-xs text-slate-500 dark:text-slate-400 mt-1">Pemetaan kuadran prioritas kebijakan dan matriks scatter stabilitas dimensi.</p>
+              </figcaption>
+            </figure>
+
+            <figure class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
+              <img data-img="gallery5" alt="Visualisasi Distribusi Monte Carlo dan Analisis Multivariat PCA" class="w-full aspect-[4/3] object-cover bg-slate-100 dark:bg-slate-800" />
+              <figcaption class="p-4">
+                <h4 data-i18n="gal_5_title" class="font-bold text-brand-navy dark:text-white text-sm">5. Distribusi MC &amp; Multivariat PCA</h4>
+                <p data-i18n="gal_5_desc" class="text-xs text-slate-500 dark:text-slate-400 mt-1">Boxplot, violin plot sebaran Monte Carlo, heatmap, serta biplot PCA komplementer.</p>
+              </figcaption>
+            </figure>
+
+            <figure class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
+              <img data-img="gallery6" alt="Workbook Laporan Excel Lengkap" class="w-full aspect-[4/3] object-cover bg-slate-100 dark:bg-slate-800" />
+              <figcaption class="p-4">
+                <h4 data-i18n="gal_6_title" class="font-bold text-brand-navy dark:text-white text-sm">6. Workbook Laporan Excel (.xlsx)</h4>
+                <p data-i18n="gal_6_desc" class="text-xs text-slate-500 dark:text-slate-400 mt-1">Hingga 48 sheet tabel terstruktur siap olah (data, koordinat MDS, MC, &amp; audit).</p>
+              </figcaption>
+            </figure>
+          </div>
         </div>
 
-        <!-- Footer Banner Tabel -->
-        <div class="bg-[#083D44] text-teal-100 text-xs text-center py-3 px-4 font-medium">
-          StatKitLab • SustainMDS Analyzer v1.0 | Metodologi RAPFISH-MDS (Pendekatan RAPFISH Excel)
+        <!-- 1C. Pilihan Lisensi SustainMDS -->
+        <div id="lisensi" class="max-w-5xl mx-auto">
+          <div class="text-center max-w-2xl mx-auto mb-10">
+            <h3 data-i18n="lic_title" class="text-xl sm:text-2xl font-bold text-brand-navy dark:text-white">Pilih Edisi Lisensi Perpetual SustainMDS</h3>
+            <p data-i18n="lic_sub" class="text-slate-600 dark:text-slate-300 mt-2 text-sm sm:text-base">
+              Sekali bayar untuk pemakaian jangka panjang pada 1 perangkat aktif. Checkout aman melalui toko official StatKitLab.
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-8 items-stretch">
+            <!-- STANDARD CARD -->
+            <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-7 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs font-bold uppercase tracking-wider text-brand-teal dark:text-teal-300 bg-teal-50 dark:bg-teal-950/80 px-3 py-1 rounded-full">Standard Edition</span>
+                  <span class="text-xs text-slate-500 dark:text-slate-400">Perpetual • 1 PC</span>
+                </div>
+                <h4 class="text-2xl font-extrabold text-brand-navy dark:text-white">Standard License</h4>
+                <p data-i18n="std_desc" class="text-sm text-slate-600 dark:text-slate-400 mt-2">Cocok untuk skripsi, tugas akhir, laporan evaluasi dasar, dan analisis keberlanjutan reguler.</p>
+
+                <ul class="mt-6 space-y-3 text-sm text-slate-700 dark:text-slate-300 border-t border-slate-200 dark:border-slate-800 pt-6">
+                  <li data-i18n="std_f1">✓ Masa berlaku <strong>Perpetual (Sekali bayar)</strong></li>
+                  <li data-i18n="std_f2">✓ Simulasi Monte Carlo: <strong>2 – 100 iterasi</strong></li>
+                  <li data-i18n="std_f3">✓ Parameter Noise: <strong>Tetap (0,10)</strong></li>
+                  <li data-i18n="std_f4">✓ Resolusi ekspor grafik: <strong>150 / 200 DPI (22 Grafik PNG)</strong></li>
+                  <li data-i18n="std_f5">✓ Laporan Excel <strong>25 Sheet</strong> &amp; arsip paket ZIP otomatis</li>
+                  <li data-i18n="std_f6" class="text-slate-400 dark:text-slate-600">✕ Ekspor draf laporan Word (.docx) otomatis</li>
+                  <li data-i18n="std_f7" class="text-slate-400 dark:text-slate-600">✕ Grafik kuadran, multivariat &amp; noise fleksibel</li>
+                </ul>
+              </div>
+
+              <div class="mt-8 pt-4">
+                <a data-link="standardUrl" data-ga-plan="Standard Edition" target="_blank" rel="noopener noreferrer" data-i18n="std_btn"
+                   class="w-full block text-center bg-brand-navy hover:bg-slate-800 dark:bg-slate-800 dark:hover:bg-slate-700 text-white font-semibold py-3.5 px-5 rounded-xl transition shadow-sm">
+                  Beli Standard
+                </a>
+              </div>
+            </div>
+
+            <!-- PROFESSIONAL CARD -->
+            <div class="rounded-2xl border-2 border-brand-teal bg-white dark:bg-slate-900 p-7 flex flex-col justify-between shadow-lg relative">
+              <div data-i18n="pro_badge" class="absolute -top-3.5 right-6 bg-brand-teal text-white text-xs font-bold px-3 py-1 rounded-full shadow">
+                REKOMENDASI TESIS &amp; JURNAL
+              </div>
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs font-bold uppercase tracking-wider text-brand-teal dark:text-teal-300 bg-teal-50 dark:bg-teal-950/80 px-3 py-1 rounded-full">Pro Edition v1.0</span>
+                  <span class="text-xs text-slate-500 dark:text-slate-400">Perpetual • 1 PC</span>
+                </div>
+                <h4 class="text-2xl font-extrabold text-brand-navy dark:text-white">Professional License</h4>
+                <p data-i18n="pro_desc" class="text-sm text-slate-600 dark:text-slate-400 mt-2">Edisi lengkap untuk tesis, disertasi, kajian kebijakan, dan publikasi jurnal ilmiah bereputasi.</p>
+
+                <ul class="mt-6 space-y-3 text-sm text-slate-700 dark:text-slate-300 border-t border-slate-200 dark:border-slate-800 pt-6">
+                  <li data-i18n="pro_f1">✓ Masa berlaku <strong>Perpetual (Sekali bayar)</strong></li>
+                  <li data-i18n="pro_f2">✓ Simulasi Monte Carlo: <strong>2 – 500 iterasi</strong></li>
+                  <li data-i18n="pro_f3">✓ Parameter Noise: <strong>Fleksibel (0,05 – 0,20) + uji multi-SD</strong></li>
+                  <li data-i18n="pro_f4">✓ Resolusi grafik jurnal: <strong>300 / 600 DPI (49 Grafik PNG)</strong></li>
+                  <li data-i18n="pro_f5">✓ <strong>Auto-generate Draf Laporan Word (.docx)</strong> lengkap</li>
+                  <li data-i18n="pro_f6">✓ Laporan Excel <strong>48 Sheet</strong>, Grafik Kuadran, Shepard &amp; PCA</li>
+                  <li data-i18n="pro_f7">✓ Dapat memilih mode profil Standard maupun Professional</li>
+                </ul>
+              </div>
+
+              <div class="mt-8 pt-4">
+                <a data-link="proUrl" data-ga-plan="Professional Edition" target="_blank" rel="noopener noreferrer" data-i18n="pro_btn"
+                   class="w-full block text-center bg-brand-cta hover:opacity-95 text-white font-semibold py-3.5 px-5 rounded-xl transition shadow-md">
+                  Beli Professional
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 1D. Tabel Perbandingan Lengkap Standard vs Pro -->
+        <div id="perbandingan" class="max-w-5xl mx-auto">
+          <div class="rounded-2xl overflow-hidden border border-slate-300 dark:border-slate-700 shadow-lg bg-white dark:bg-slate-900">
+            <div class="bg-[#083D44] text-white px-6 py-5 flex flex-col sm:flex-row sm:items-center gap-4">
+              <img data-img="logo" alt="StatKitLab" class="w-11 h-11 rounded-xl bg-brand-teal object-cover shrink-0 shadow" />
+              <div>
+                <h4 data-i18n="tbl_title" class="text-xl sm:text-2xl font-extrabold tracking-tight">Perbandingan Fitur &amp; Output SustainMDS Analyzer</h4>
+                <p data-i18n="tbl_sub" class="text-xs sm:text-sm text-teal-100 mt-0.5">Metodologi RAPFISH-MDS (Pendekatan RAPFISH Excel) • Perbandingan Edisi Standard vs Pro</p>
+              </div>
+            </div>
+
+            <div class="overflow-x-auto">
+              <table class="w-full text-sm border-collapse min-w-[680px]">
+                <thead>
+                  <tr class="text-white font-bold text-center">
+                    <th data-i18n="tbl_col_aspect" class="bg-[#2C3E50] py-3.5 px-4 text-left w-[30%] border-r border-slate-600">Aspek / Jenis Output</th>
+                    <th class="bg-[#2E7D87] py-3.5 px-4 w-[35%] border-r border-teal-600">STANDARD EDITION</th>
+                    <th data-i18n="tbl_col_pro" class="bg-[#B86228] py-3.5 px-4 w-[35%]">PRO EDITION (Jurnal &amp; Tesis)</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 dark:divide-slate-800 text-slate-800 dark:text-slate-200">
+                  <tr>
+                    <td colspan="3" data-i18n="tbl_cat_1" class="bg-[#5A6C7D] dark:bg-slate-800 text-white font-bold text-xs tracking-wider uppercase py-2 px-4">
+                      Metodologi &amp; Parameter Komputasi
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="tbl_r1_lbl" class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Basis Metodologi</td>
+                    <td colspan="2" data-i18n="tbl_r1_val" class="bg-[#EBF4F6] dark:bg-slate-900/70 text-center py-3 px-4 font-medium">
+                      Pendekatan RAPFISH Excel (Ordinasi MDS, Leverage &amp; Monte Carlo)
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="tbl_r2_lbl" class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Hasil Utama (Indeks, Stress, R²)</td>
+                    <td colspan="2" data-i18n="tbl_r2_val" class="bg-white dark:bg-slate-950 text-center py-3 px-4 font-medium">
+                      Identik 100% (algoritma SMACOF &amp; anchor sama)
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="tbl_r3_lbl" class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Iterasi Monte Carlo (MC)</td>
+                    <td data-i18n="tbl_r3_std" class="bg-[#EBF4F6] dark:bg-slate-900/70 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800">2 – 100 Iterasi</td>
+                    <td data-i18n="tbl_r3_pro" class="bg-[#FDF4EC] dark:bg-amber-950/20 text-center py-3 px-4 font-semibold text-amber-900 dark:text-amber-300">2 – 500 Iterasi</td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="tbl_r4_lbl" class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Parameter Noise MC</td>
+                    <td data-i18n="tbl_r4_std" class="bg-white dark:bg-slate-950 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800">Tetap (0,10)</td>
+                    <td data-i18n="tbl_r4_pro" class="bg-white dark:bg-slate-950 text-center py-3 px-4 font-semibold text-amber-900 dark:text-amber-300">Fleksibel (0,05 – 0,20) + uji multi-SD</td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="tbl_r5_lbl" class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Mode Profil &amp; Validasi Internal</td>
+                    <td data-i18n="tbl_r5_std" class="bg-[#EBF4F6] dark:bg-slate-900/70 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800">
+                      Profil Standard<br><span class="text-xs text-slate-600 dark:text-slate-400">(32/32 pemeriksaan lulus)</span>
+                    </td>
+                    <td data-i18n="tbl_r5_pro" class="bg-[#FDF4EC] dark:bg-amber-950/20 text-center py-3 px-4 font-semibold text-amber-900 dark:text-amber-300">
+                      Pilih Profil Standard/Pro<br><span class="text-xs font-normal text-slate-700 dark:text-slate-300">(75/75 pemeriksaan lulus)</span>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td colspan="3" data-i18n="tbl_cat_2" class="bg-[#5A6C7D] dark:bg-slate-800 text-white font-bold text-xs tracking-wider uppercase py-2 px-4">
+                      Output Dokumen &amp; Data
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="tbl_r6_lbl" class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">File Arsip Utama</td>
+                    <td colspan="2" data-i18n="tbl_r6_val" class="bg-white dark:bg-slate-950 text-center py-3 px-4 font-medium">
+                      Paket ZIP terstruktur otomatis
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="tbl_r7_lbl" class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Laporan Excel (.xlsx)</td>
+                    <td data-i18n="tbl_r7_std" class="bg-[#EBF4F6] dark:bg-slate-900/70 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800">
+                      <strong>25 Sheet</strong> (Data, Indeks MDS, MC &amp; Leverage dasar)
+                    </td>
+                    <td data-i18n="tbl_r7_pro" class="bg-[#FDF4EC] dark:bg-amber-950/20 text-center py-3 px-4 font-semibold text-amber-900 dark:text-amber-300">
+                      <strong>48 Sheet</strong> (+23 sheet: Kuadran, Uji Sensitivitas &amp; PCA)
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="tbl_r8_lbl" class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Laporan Otomatis Word (.docx)</td>
+                    <td data-i18n="tbl_r8_std" class="bg-white dark:bg-slate-950 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800 text-slate-400">Tidak tersedia</td>
+                    <td data-i18n="tbl_r8_pro" class="bg-white dark:bg-slate-950 text-center py-3 px-4 font-semibold text-amber-900 dark:text-amber-300">
+                      Tersedia (Rumus, tabel hasil &amp; daftar pustaka)
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="tbl_r9_lbl" class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Laporan Audit &amp; Panduan</td>
+                    <td data-i18n="tbl_r9_std" class="bg-[#EBF4F6] dark:bg-slate-900/70 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800">
+                      Audit dasar &amp; narasi interpretasi teks
+                    </td>
+                    <td data-i18n="tbl_r9_pro" class="bg-[#FDF4EC] dark:bg-amber-950/20 text-center py-3 px-4 font-semibold text-amber-900 dark:text-amber-300">
+                      Audit lengkap + Checklist Output Kuadran
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td colspan="3" data-i18n="tbl_cat_3" class="bg-[#5A6C7D] dark:bg-slate-800 text-white font-bold text-xs tracking-wider uppercase py-2 px-4">
+                      Output Grafik &amp; Visualisasi
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="tbl_r10_lbl" class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Resolusi Gambar (PNG)</td>
+                    <td class="bg-white dark:bg-slate-950 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800">150 / 200 DPI</td>
+                    <td data-i18n="tbl_r10_pro" class="bg-white dark:bg-slate-950 text-center py-3 px-4 font-semibold text-amber-900 dark:text-amber-300">300 / 600 DPI (Standar cetak &amp; jurnal)</td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="tbl_r11_lbl" class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Total Grafik Visualisasi</td>
+                    <td data-i18n="tbl_r11_std" class="bg-[#EBF4F6] dark:bg-slate-900/70 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800 font-semibold">22 Grafik PNG</td>
+                    <td data-i18n="tbl_r11_pro" class="bg-[#FDF4EC] dark:bg-amber-950/20 text-center py-3 px-4 font-bold text-amber-900 dark:text-amber-300">49 Grafik PNG (+27 grafik eksklusif)</td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="tbl_r12_lbl" class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Grafik Indeks &amp; Radar</td>
+                    <td colspan="2" data-i18n="tbl_r12_val" class="bg-white dark:bg-slate-950 text-center py-3 px-4 font-medium">
+                      4 Grafik Batang Indeks + 1 Grafik Radar (Kite Diagram)
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="tbl_r13_lbl" class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Grafik MDS &amp; Goodness-of-Fit</td>
+                    <td data-i18n="tbl_r13_std" class="bg-[#EBF4F6] dark:bg-slate-900/70 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800">
+                      <strong>6 Grafik</strong> (Peta Ordinasi 2D, Stress, R²)
+                    </td>
+                    <td data-i18n="tbl_r13_pro" class="bg-[#FDF4EC] dark:bg-amber-950/20 text-center py-3 px-4 font-semibold text-amber-900 dark:text-amber-300">
+                      <strong>14 Grafik</strong> (+5 Shepard Diagram &amp; Residual Stress)
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="tbl_r14_lbl" class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Grafik Leverage &amp; Kuadran</td>
+                    <td data-i18n="tbl_r14_std" class="bg-white dark:bg-slate-950 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800">
+                      <strong>6 Grafik</strong> Batang Leverage per dimensi &amp; gabungan
+                    </td>
+                    <td data-i18n="tbl_r14_pro" class="bg-white dark:bg-slate-950 text-center py-3 px-4 font-semibold text-amber-900 dark:text-amber-300">
+                      <strong>21 Grafik</strong> (+10 Matriks/Scatter Kuadran &amp; Stabilitas)
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="tbl_r15_lbl" class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3 px-4 border-r border-slate-500 dark:border-slate-800">Grafik MC &amp; Multivariat</td>
+                    <td data-i18n="tbl_r15_std" class="bg-[#EBF4F6] dark:bg-slate-900/70 text-center py-3 px-4 border-r border-slate-200 dark:border-slate-800">
+                      <strong>2 Grafik</strong> Monte Carlo dasar
+                    </td>
+                    <td data-i18n="tbl_r15_pro" class="bg-[#FDF4EC] dark:bg-amber-950/20 text-center py-3 px-4 font-semibold text-amber-900 dark:text-amber-300">
+                      <strong>9 Grafik</strong> (+Boxplot MC, Heatmap, Violin &amp; PCA)
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td colspan="3" data-i18n="tbl_cat_4" class="bg-[#5A6C7D] dark:bg-slate-800 text-white font-bold text-xs tracking-wider uppercase py-2 px-4">
+                      Rekomendasi Penggunaan
+                    </td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="tbl_r16_lbl" class="bg-[#435565] dark:bg-slate-900 text-white font-semibold py-3.5 px-4 border-r border-slate-500 dark:border-slate-800">Target Pengguna Ideal</td>
+                    <td data-i18n="tbl_r16_std" class="bg-white dark:bg-slate-950 text-center py-3.5 px-4 border-r border-slate-200 dark:border-slate-800 font-medium">
+                      Skripsi, Tugas Akhir, &amp; Analisis Dasar
+                    </td>
+                    <td data-i18n="tbl_r16_pro" class="bg-[#FDF4EC] dark:bg-amber-950/20 text-center py-3.5 px-4 font-bold text-amber-900 dark:text-amber-300">
+                      Tesis, Disertasi, Kajian Kebijakan, &amp; Jurnal
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div data-i18n="tbl_footer" class="bg-[#083D44] text-teal-100 text-xs text-center py-3 px-4 font-medium">
+              StatKitLab • SustainMDS Analyzer v1.0 | Metodologi RAPFISH-MDS (Pendekatan RAPFISH Excel)
+            </div>
+          </div>
         </div>
       </div>
+
+      <!-- PANEL 2: DETAIL ACTORMAP (PENDEKATAN MACTOR, COMING SOON, TANPA GAMBAR PREVIEW) -->
+      <div id="panel-actormap" class="hidden pt-10 space-y-10">
+        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-5 border-b border-slate-200 dark:border-slate-800">
+            <div>
+              <div class="flex flex-wrap items-center gap-2.5 mb-2">
+                <span data-i18n="act_badge_status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-800 dark:bg-amber-950/80 dark:text-amber-300 border border-amber-200 dark:border-amber-800">
+                  <span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>
+                  Coming Soon • Dalam Pengembangan
+                </span>
+                <span class="text-xs font-medium text-slate-500 dark:text-slate-400">Windows 10/11 (64-bit) • Single Edition</span>
+              </div>
+              <h3 class="text-2xl font-extrabold text-brand-navy dark:text-white">
+                ActorMap v1.0 <span data-i18n="act_subtitle" class="text-base sm:text-lg font-semibold text-brand-teal dark:text-teal-400">— Analisis Pemangku Kepentingan (Pendekatan MACTOR)</span>
+              </h3>
+            </div>
+            <div class="shrink-0">
+              <span data-i18n="act_method_pill" class="inline-block py-2 px-4 rounded-xl bg-teal-50 dark:bg-teal-950/70 border border-teal-200 dark:border-teal-800 text-brand-teal dark:text-teal-300 text-xs font-bold">
+                Metode Prospektif Michel Godet
+              </span>
+            </div>
+          </div>
+
+          <p data-i18n="act_lead" class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed mt-5">
+            <strong>ActorMap</strong> adalah perangkat lunak desktop mandiri untuk pemetaan strategi, relasi kekuatan, dan dinamika kepentingan antaraktor (<em>stakeholder analysis</em>) menggunakan pendekatan prospektif <strong>MACTOR</strong> (<em>Matrix of Alliances and Conflicts: Tactics, Objectives and Recommendations</em>) karya Michel Godet. Dirancang untuk memberikan transparansi perhitungan matematis secara penuh bagi peneliti kebijakan publik, perencanaan wilayah, dan tata kelola sumber daya.
+          </p>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-6">
+            <div class="p-4 rounded-xl bg-brand-surface dark:bg-slate-950 border border-slate-200/80 dark:border-slate-800">
+              <div data-i18n="act_c1_tag" class="text-xs font-bold text-brand-teal dark:text-teal-400 mb-1">01 • MATRIKS PENGARUH</div>
+              <div class="font-bold text-sm text-brand-navy dark:text-white mb-1">MDI, MDII &amp; Daya Saing (R<sub>i</sub>)</div>
+              <p data-i18n="act_c1_desc" class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Menghitung pengaruh langsung dan tidak langsung antaraktor beserta koefisien daya saing secara deterministik.</p>
+            </div>
+
+            <div class="p-4 rounded-xl bg-brand-surface dark:bg-slate-950 border border-slate-200/80 dark:border-slate-800">
+              <div data-i18n="act_c2_tag" class="text-xs font-bold text-brand-teal dark:text-teal-400 mb-1">02 • POSISI &amp; TUJUAN</div>
+              <div data-i18n="act_c2_title" class="font-bold text-sm text-brand-navy dark:text-white mb-1">Aliansi (3CAA) &amp; Konflik (3DAA)</div>
+              <p data-i18n="act_c2_desc" class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Menganalisis matriks posisi tertimbang (3MAO), konvergensi, divergensi, serta tingkat ambivalensi aktor (<em>EQ<sub>i</sub></em>).</p>
+            </div>
+
+            <div class="p-4 rounded-xl bg-brand-surface dark:bg-slate-950 border border-slate-200/80 dark:border-slate-800">
+              <div data-i18n="act_c3_tag" class="text-xs font-bold text-brand-teal dark:text-teal-400 mb-1">03 • PEMETAAN VISUAL</div>
+              <div data-i18n="act_c3_title" class="font-bold text-sm text-brand-navy dark:text-white mb-1">Peta Kuadran &amp; Korespondensi</div>
+              <p data-i18n="act_c3_desc" class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Menghasilkan peta pengaruh-ketergantungan 4 kuadran, peta korespondensi (CA), dan grafik jejaring aktor beresolusi tinggi.</p>
+            </div>
+
+            <div class="p-4 rounded-xl bg-brand-surface dark:bg-slate-950 border border-slate-200/80 dark:border-slate-800">
+              <div data-i18n="act_c4_tag" class="text-xs font-bold text-brand-teal dark:text-teal-400 mb-1">04 • ALUR KERJA PRAKTIS</div>
+              <div data-i18n="act_c4_title" class="font-bold text-sm text-brand-navy dark:text-white mb-1">Input Excel &amp; Ekspor Laporan</div>
+              <p data-i18n="act_c4_desc" class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Template input Excel siap pakai dengan ekspor seluruh matriks perhitungan dan ringkasan interpretasi otomatis.</p>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <p data-i18n="act_note" class="text-xs text-slate-500 dark:text-slate-400">
+              ActorMap dirancang dalam satu edisi lengkap (Single Edition) dengan dukungan antarmuka dan laporan dwibahasa (Indonesia &amp; Inggris).
+            </p>
+            <button type="button" onclick="selectProduct('sustainmds', false)" data-i18n="act_back_btn"
+              class="text-xs font-bold text-brand-teal dark:text-teal-400 hover:underline shrink-0">
+              ← Kembali ke SustainMDS Analyzer
+            </button>
+          </div>
+        </div>
+      </div>
+
     </div>
   </section>
 
-  <!-- LANGKAH PEMESANAN & AKTIVASI -->
-  <section id="aktivasi" class="py-16 px-4 sm:px-6">
+  <!-- =====================================================================
+       5. LANGKAH PEMESANAN & AKTIVASI (BERLAKU UNTUK SELURUH PRODUK STATKITLAB)
+       ===================================================================== -->
+  <section id="aktivasi" class="py-16 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-4 sm:px-6">
     <div class="max-w-5xl mx-auto">
-      <h2 class="text-2xl sm:text-3xl font-bold text-brand-navy dark:text-white text-center mb-10">Alur Pemesanan &amp; Aktivasi Lisensi</h2>
+      <h2 data-i18n="act_title" class="text-2xl sm:text-3xl font-bold text-brand-navy dark:text-white text-center mb-10">Alur Pemesanan &amp; Aktivasi Lisensi</h2>
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-        <div class="bg-white dark:bg-slate-900 p-5 rounded-xl border border-slate-200 dark:border-slate-800">
-          <span class="text-xs font-bold text-brand-teal dark:text-teal-400">LANGKAH 1</span>
-          <h4 class="font-bold text-brand-navy dark:text-white mt-1">Checkout di Shopee</h4>
-          <p class="text-xs text-slate-600 dark:text-slate-400 mt-2 leading-relaxed">Pilih edisi Standard atau Professional dan cantumkan <strong>alamat email aktif</strong> pada catatan pesanan.</p>
+        <div class="bg-brand-surface dark:bg-slate-950 p-5 rounded-xl border border-slate-200 dark:border-slate-800">
+          <span data-i18n="act_s1_tag" class="text-xs font-bold text-brand-teal dark:text-teal-400">LANGKAH 1</span>
+          <h4 data-i18n="act_s1_title" class="font-bold text-brand-navy dark:text-white mt-1">Checkout di Toko Official</h4>
+          <p data-i18n="act_s1_desc" class="text-xs text-slate-600 dark:text-slate-400 mt-2 leading-relaxed">Pilih produk serta edisi yang diinginkan dan cantumkan <strong>alamat email aktif</strong> pada catatan pesanan.</p>
         </div>
-        <div class="bg-white dark:bg-slate-900 p-5 rounded-xl border border-slate-200 dark:border-slate-800">
-          <span class="text-xs font-bold text-brand-teal dark:text-teal-400">LANGKAH 2</span>
-          <h4 class="font-bold text-brand-navy dark:text-white mt-1">Terima Serial Key</h4>
-          <p class="text-xs text-slate-600 dark:text-slate-400 mt-2 leading-relaxed">Serial Key resmi dan tautan unduhan installer dikirimkan melalui Chat Shopee / Email Anda.</p>
+        <div class="bg-brand-surface dark:bg-slate-950 p-5 rounded-xl border border-slate-200 dark:border-slate-800">
+          <span data-i18n="act_s2_tag" class="text-xs font-bold text-brand-teal dark:text-teal-400">LANGKAH 2</span>
+          <h4 data-i18n="act_s2_title" class="font-bold text-brand-navy dark:text-white mt-1">Terima Serial Key</h4>
+          <p data-i18n="act_s2_desc" class="text-xs text-slate-600 dark:text-slate-400 mt-2 leading-relaxed">Serial Key resmi dan tautan unduhan installer dikirimkan melalui Chat Toko / Email Anda.</p>
         </div>
-        <div class="bg-white dark:bg-slate-900 p-5 rounded-xl border border-slate-200 dark:border-slate-800">
-          <span class="text-xs font-bold text-brand-teal dark:text-teal-400">LANGKAH 3</span>
-          <h4 class="font-bold text-brand-navy dark:text-white mt-1">Instal di Windows 10/11</h4>
-          <p class="text-xs text-slate-600 dark:text-slate-400 mt-2 leading-relaxed">Jalankan installer 64-bit. Jika muncul peringatan SmartScreen, pilih <em>More info → Run anyway</em>.</p>
+        <div class="bg-brand-surface dark:bg-slate-950 p-5 rounded-xl border border-slate-200 dark:border-slate-800">
+          <span data-i18n="act_s3_tag" class="text-xs font-bold text-brand-teal dark:text-teal-400">LANGKAH 3</span>
+          <h4 data-i18n="act_s3_title" class="font-bold text-brand-navy dark:text-white mt-1">Instal di Windows 10/11</h4>
+          <p data-i18n="act_s3_desc" class="text-xs text-slate-600 dark:text-slate-400 mt-2 leading-relaxed">Jalankan installer 64-bit. Jika muncul peringatan SmartScreen, pilih <em>More info → Run anyway</em>.</p>
         </div>
-        <div class="bg-white dark:bg-slate-900 p-5 rounded-xl border border-slate-200 dark:border-slate-800">
-          <span class="text-xs font-bold text-brand-teal dark:text-teal-400">LANGKAH 4</span>
-          <h4 class="font-bold text-brand-navy dark:text-white mt-1">Verifikasi OTP</h4>
-          <p class="text-xs text-slate-600 dark:text-slate-400 mt-2 leading-relaxed">Buka menu <em>License</em>, masukkan Email &amp; Serial Key, lalu konfirmasi kode OTP dari email Anda.</p>
+        <div class="bg-brand-surface dark:bg-slate-950 p-5 rounded-xl border border-slate-200 dark:border-slate-800">
+          <span data-i18n="act_s4_tag" class="text-xs font-bold text-brand-teal dark:text-teal-400">LANGKAH 4</span>
+          <h4 data-i18n="act_s4_title" class="font-bold text-brand-navy dark:text-white mt-1">Verifikasi OTP</h4>
+          <p data-i18n="act_s4_desc" class="text-xs text-slate-600 dark:text-slate-400 mt-2 leading-relaxed">Buka menu <em>License</em>, masukkan Email &amp; Serial Key, lalu konfirmasi kode OTP dari email Anda.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FAQ -->
-  <section id="faq" class="py-16 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-4 sm:px-6">
+  <!-- =====================================================================
+       6. FAQ
+       ===================================================================== -->
+  <section id="faq" class="py-16 bg-brand-surface dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 px-4 sm:px-6">
     <div class="max-w-3xl mx-auto">
-      <h2 class="text-2xl sm:text-3xl font-bold text-brand-navy dark:text-white text-center mb-8">Pertanyaan Umum (FAQ)</h2>
+      <h2 data-i18n="faq_title" class="text-2xl sm:text-3xl font-bold text-brand-navy dark:text-white text-center mb-8">Pertanyaan Umum (FAQ)</h2>
       <div class="space-y-4">
-        <details class="group bg-brand-surface dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-xl p-5" open>
+        <details class="group bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-5" open>
           <summary class="font-semibold text-brand-navy dark:text-white cursor-pointer list-none flex justify-between items-center">
-            <span>Apakah aplikasi ini bisa berjalan di Windows 10 dan Windows 11?</span>
+            <span data-i18n="faq_1_q">Apakah aplikasi StatKitLab bisa berjalan di Windows 10 dan Windows 11?</span>
             <span class="text-brand-teal dark:text-teal-400 font-bold">+</span>
           </summary>
-          <p class="text-sm text-slate-600 dark:text-slate-400 mt-3 leading-relaxed">
-            Ya, SustainMDS Analyzer mendukung sistem operasi <strong>Windows 10 dan Windows 11 (64-bit)</strong>. Aplikasi ini tidak memerlukan instalasi Add-in makro di Microsoft Excel dan belum mendukung macOS.
+          <p data-i18n="faq_1_a" class="text-sm text-slate-600 dark:text-slate-400 mt-3 leading-relaxed">
+            Ya, seluruh aplikasi desktop StatKitLab mendukung sistem operasi <strong>Windows 10 dan Windows 11 (64-bit)</strong> secara mandiri (<em>standalone</em>). Tidak memerlukan instalasi Add-in makro di Microsoft Excel dan belum mendukung macOS.
           </p>
         </details>
 
-        <details class="group bg-brand-surface dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-xl p-5">
+        <details class="group bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-5">
           <summary class="font-semibold text-brand-navy dark:text-white cursor-pointer list-none flex justify-between items-center">
-            <span>Apakah harus selalu terhubung ke internet saat mengolah data?</span>
+            <span data-i18n="faq_2_q">Apakah harus selalu terhubung ke internet saat mengolah data?</span>
             <span class="text-brand-teal dark:text-teal-400 font-bold">+</span>
           </summary>
-          <p class="text-sm text-slate-600 dark:text-slate-400 mt-3 leading-relaxed">
+          <p data-i18n="faq_2_a" class="text-sm text-slate-600 dark:text-slate-400 mt-3 leading-relaxed">
             Koneksi internet hanya diwajibkan saat aktivasi pertama kali (verifikasi OTP email). Setelah lisensi aktif, aplikasi dapat digunakan secara <strong>offline hingga maksimal 30 hari</strong> sebelum sistem melakukan revalidasi otomatis.
           </p>
         </details>
 
-        <details class="group bg-brand-surface dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-xl p-5">
+        <details class="group bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-5">
           <summary class="font-semibold text-brand-navy dark:text-white cursor-pointer list-none flex justify-between items-center">
-            <span>Bagaimana jika muncul peringatan Windows Defender SmartScreen saat instalasi?</span>
+            <span data-i18n="faq_3_q">Bagaimana jika muncul peringatan Windows Defender SmartScreen saat instalasi?</span>
             <span class="text-brand-teal dark:text-teal-400 font-bold">+</span>
           </summary>
-          <p class="text-sm text-slate-600 dark:text-slate-400 mt-3 leading-relaxed">
+          <p data-i18n="faq_3_a" class="text-sm text-slate-600 dark:text-slate-400 mt-3 leading-relaxed">
             Peringatan SmartScreen muncul secara wajar pada aplikasi desktop independen baru. Anda cukup mengklik tulisan <strong>"More info"</strong> lalu klik tombol <strong>"Run anyway"</strong> untuk melanjutkan proses instalasi dengan aman.
           </p>
         </details>
@@ -671,7 +935,9 @@
     </div>
   </section>
 
-  <!-- FOOTER -->
+  <!-- =====================================================================
+       7. FOOTER
+       ===================================================================== -->
   <footer class="bg-brand-navy text-slate-400 py-10 px-4 sm:px-6 text-sm">
     <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
       <div class="flex items-center gap-3">
@@ -681,16 +947,484 @@
         <span>statkitlab@gmail.com</span>
       </div>
       <div class="flex items-center gap-6">
-        <a data-link="shopeeStoreUrl" data-ga-plan="Shopee Store Footer" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">Toko Resmi Shopee</a>
-        <span>© 2026 StatKitLab. Hak Cipta Dilindungi.</span>
+        <a data-link="storeUrl" data-ga-plan="Official Store Footer" target="_blank" rel="noopener noreferrer" data-i18n="footer_store" class="hover:text-white transition">Toko Official</a>
+        <span data-i18n="footer_copy">© 2026 StatKitLab. Hak Cipta Dilindungi.</span>
       </div>
     </div>
   </footer>
 
-  <!-- SCRIPT OTOMATIS UNTUK GAMBAR, LINK SHOPEE, PELACAKAN EVENT GA4 & TOGGLE TEMA -->
+  <!-- =====================================================================
+       SCRIPT DWIBAHASA (ID/EN), PRODUCT SWITCHER, DEEP-LINK URL, FILTER KATALOG, GA4 & TEMA
+       ===================================================================== -->
   <script>
+    const TRANSLATIONS = {
+      id: {
+        nav_home: "Beranda",
+        nav_catalog: "Katalog Produk",
+        nav_detail: "Detail Produk",
+        nav_dd_mds: "Analisis Keberlanjutan RAPFISH-MDS",
+        nav_dd_act: "Analisis Aktor (Pendekatan MACTOR)",
+        badge_avail_short: "Rilis",
+        badge_soon_short: "Segera",
+        nav_activation: "Aktivasi",
+        nav_faq: "FAQ",
+        nav_cta: "Toko Official",
+
+        hero_title: 'Perangkat Lunak Analisis <span class="text-brand-teal dark:text-teal-400">Riset &amp; Kebijakan</span> Tanpa Error Makro Excel',
+        hero_desc: 'Ekosistem aplikasi desktop mandiri (<em>standalone</em>) dengan metodologi transparan, validasi numerik ketat, grafik resolusi publikasi hingga 600 DPI, serta laporan otomatis.',
+        hero_btn_primary: "Jelajahi Katalog Produk",
+        hero_btn_secondary: "Detail SustainMDS v1.0",
+        hero_check_1: "✓ Standalone Windows 10/11",
+        hero_check_2: "✓ Lisensi Perpetual (Sekali Bayar)",
+        hero_check_3: "✓ Non-Black-Box & Audit Diagnostik",
+
+        cat_eyebrow: "Lini Perangkat Lunak",
+        cat_title: "Katalog Produk StatKitLab",
+        cat_desc: "Pilih perangkat lunak sesuai kebutuhan metode penelitian Anda untuk melihat rincian fitur, keluaran analisis, dan paket lisensi.",
+        cat_filter_all: "Semua (2)",
+        cat_filter_avail: "Tersedia (1)",
+        cat_filter_soon: "Coming Soon (1)",
+        cat_badge_avail: '<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Tersedia • v1.0',
+        cat_badge_soon: '<span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span> Coming Soon • v1.0',
+        cat_mds_desc: 'Aplikasi desktop analisis keberlanjutan multidimensi berbasis metode <strong>RAPFISH-MDS</strong> (Kavanagh &amp; Pitcher). Dilengkapi ordinasi SMACOF, analisis sensitivitas <em>Leverage</em>, simulasi Monte Carlo hingga 500x, grafik 600 DPI, serta ekspor draf laporan Word (.docx).',
+        cat_mds_ed: "• Edisi: Standard & Pro",
+        cat_act_desc: 'Perangkat lunak analisis pemangku kepentingan (<em>stakeholder analysis</em>) menggunakan pendekatan prospektif <strong>MACTOR</strong> (Michel Godet): perhitungan matriks pengaruh langsung/tidak langsung (MDI/MDII), koefisien daya saing (<em>R<sub>i</sub></em>), konvergensi aliansi (3CAA), divergensi konflik (3DAA), serta pemetaan kuadran.',
+        cat_act_ed: "• Rilis: Single Edition",
+        cat_os: "• OS: Windows 10/11 64-bit",
+        cat_btn_detail: "Lihat Detail & Lisensi",
+        cat_btn_buy: "Beli →",
+        cat_btn_detail_act: "Lihat Rincian Metodologi & Fitur",
+
+        det_eyebrow: "Spesifikasi & Paket Lisensi",
+        det_title: "Detail Perangkat Lunak",
+
+        feat_title: "Keunggulan SustainMDS Analyzer v1.0",
+        feat_sub: 'Mengatasi kendala kompatibilitas <em>Add-in</em> makro Excel lawas sekaligus menjaga akuntabilitas metodologi di hadapan penguji dan <em>reviewer</em> jurnal.',
+        feat_1_title: "Standalone Desktop App",
+        feat_1_desc: "Berjalan langsung di Windows 10/11 64-bit tanpa menginstal makro Add-in ke dalam Excel. Excel hanya dipakai untuk mengisi template input data yang bersih.",
+        feat_2_title: "Metodologi Transparan",
+        feat_2_desc: 'Mengacu pada kerangka RAPFISH-MDS standar internasional (Kavanagh &amp; Pitcher). Menyajikan diagnostik <em>Normalized Stress</em>, <em>R²</em>, sensitivitas <em>Leverage</em>, dan log parameter secara terbuka.',
+        feat_3_title: "Grafik 600 DPI & Draf DOCX",
+        feat_3_desc: 'Tidak perlu tangkap layar (<em>screenshot</em>) manual yang pecah. Ekspor grafik siap cetak hingga 600 DPI dan draf laporan terstruktur dalam format Microsoft Word (.docx).',
+
+        gal_title: "Pratinjau Output Analisis SustainMDS",
+        gal_sub: "Seluruh grafik, matriks evaluasi, dan dokumen laporan ter-generate otomatis dalam satu paket terorganisir.",
+        gal_1_title: "1. Grafik Ordinasi & Kite Diagram",
+        gal_1_desc: "Visualisasi indeks keberlanjutan per dimensi dan multidimensi beresolusi tinggi.",
+        gal_2_title: "2. Analisis Leverage & Monte Carlo",
+        gal_2_desc: "Identifikasi atribut paling sensitif serta uji stabilitas skor hingga 500 iterasi.",
+        gal_3_title: "3. Draf Laporan Word (.docx)",
+        gal_3_desc: "Narasi interpretasi, rumus, tabel hasil, dan daftar pustaka otomatis (Edisi Pro).",
+        gal_4_title: "4. Grafik Kuadran & Stabilitas",
+        gal_4_desc: "Pemetaan kuadran prioritas kebijakan dan matriks scatter stabilitas dimensi.",
+        gal_5_title: "5. Distribusi MC & Multivariat PCA",
+        gal_5_desc: "Boxplot, violin plot sebaran Monte Carlo, heatmap, serta biplot PCA komplementer.",
+        gal_6_title: "6. Workbook Laporan Excel (.xlsx)",
+        gal_6_desc: "Hingga 48 sheet tabel terstruktur siap olah (data, koordinat MDS, MC, & audit).",
+
+        lic_title: "Pilih Edisi Lisensi Perpetual SustainMDS",
+        lic_sub: "Sekali bayar untuk pemakaian jangka panjang pada 1 perangkat aktif. Checkout aman melalui toko official StatKitLab.",
+        std_desc: "Cocok untuk skripsi, tugas akhir, laporan evaluasi dasar, dan analisis keberlanjutan reguler.",
+        std_f1: "✓ Masa berlaku <strong>Perpetual (Sekali bayar)</strong>",
+        std_f2: "✓ Simulasi Monte Carlo: <strong>2 – 100 iterasi</strong>",
+        std_f3: "✓ Parameter Noise: <strong>Tetap (0,10)</strong>",
+        std_f4: "✓ Resolusi ekspor grafik: <strong>150 / 200 DPI (22 Grafik PNG)</strong>",
+        std_f5: "✓ Laporan Excel <strong>25 Sheet</strong> &amp; arsip paket ZIP otomatis",
+        std_f6: "✕ Ekspor draf laporan Word (.docx) otomatis",
+        std_f7: "✕ Grafik kuadran, multivariat &amp; noise fleksibel",
+        std_btn: "Beli Standard",
+
+        pro_badge: "REKOMENDASI TESIS & JURNAL",
+        pro_desc: "Edisi lengkap untuk tesis, disertasi, kajian kebijakan, dan publikasi jurnal ilmiah bereputasi.",
+        pro_f1: "✓ Masa berlaku <strong>Perpetual (Sekali bayar)</strong>",
+        pro_f2: "✓ Simulasi Monte Carlo: <strong>2 – 500 iterasi</strong>",
+        pro_f3: "✓ Parameter Noise: <strong>Fleksibel (0,05 – 0,20) + uji multi-SD</strong>",
+        pro_f4: "✓ Resolusi grafik jurnal: <strong>300 / 600 DPI (49 Grafik PNG)</strong>",
+        pro_f5: "✓ <strong>Auto-generate Draf Laporan Word (.docx)</strong> lengkap",
+        pro_f6: "✓ Laporan Excel <strong>48 Sheet</strong>, Grafik Kuadran, Shepard &amp; PCA",
+        pro_f7: "✓ Dapat memilih mode profil Standard maupun Professional",
+        pro_btn: "Beli Professional",
+
+        tbl_title: "Perbandingan Fitur & Output SustainMDS Analyzer",
+        tbl_sub: "Metodologi RAPFISH-MDS (Pendekatan RAPFISH Excel) • Perbandingan Edisi Standard vs Pro",
+        tbl_col_aspect: "Aspek / Jenis Output",
+        tbl_col_pro: "PRO EDITION (Jurnal & Tesis)",
+        tbl_cat_1: "Metodologi & Parameter Komputasi",
+        tbl_r1_lbl: "Basis Metodologi",
+        tbl_r1_val: "Pendekatan RAPFISH Excel (Ordinasi MDS, Leverage & Monte Carlo)",
+        tbl_r2_lbl: "Hasil Utama (Indeks, Stress, R²)",
+        tbl_r2_val: "Identik 100% (algoritma SMACOF & anchor sama)",
+        tbl_r3_lbl: "Iterasi Monte Carlo (MC)",
+        tbl_r3_std: "2 – 100 Iterasi",
+        tbl_r3_pro: "2 – 500 Iterasi",
+        tbl_r4_lbl: "Parameter Noise MC",
+        tbl_r4_std: "Tetap (0,10)",
+        tbl_r4_pro: "Fleksibel (0,05 – 0,20) + uji multi-SD",
+        tbl_r5_lbl: "Mode Profil & Validasi Internal",
+        tbl_r5_std: 'Profil Standard<br><span class="text-xs text-slate-600 dark:text-slate-400">(32/32 pemeriksaan lulus)</span>',
+        tbl_r5_pro: 'Pilih Profil Standard/Pro<br><span class="text-xs font-normal text-slate-700 dark:text-slate-300">(75/75 pemeriksaan lulus)</span>',
+        tbl_cat_2: "Output Dokumen & Data",
+        tbl_r6_lbl: "File Arsip Utama",
+        tbl_r6_val: "Paket ZIP terstruktur otomatis",
+        tbl_r7_lbl: "Laporan Excel (.xlsx)",
+        tbl_r7_std: "<strong>25 Sheet</strong> (Data, Indeks MDS, MC &amp; Leverage dasar)",
+        tbl_r7_pro: "<strong>48 Sheet</strong> (+23 sheet: Kuadran, Uji Sensitivitas &amp; PCA)",
+        tbl_r8_lbl: "Laporan Otomatis Word (.docx)",
+        tbl_r8_std: "Tidak tersedia",
+        tbl_r8_pro: "Tersedia (Rumus, tabel hasil & daftar pustaka)",
+        tbl_r9_lbl: "Laporan Audit & Panduan",
+        tbl_r9_std: "Audit dasar & narasi interpretasi teks",
+        tbl_r9_pro: "Audit lengkap + Checklist Output Kuadran",
+        tbl_cat_3: "Output Grafik & Visualisasi",
+        tbl_r10_lbl: "Resolusi Gambar (PNG)",
+        tbl_r10_pro: "300 / 600 DPI (Standar cetak & jurnal)",
+        tbl_r11_lbl: "Total Grafik Visualisasi",
+        tbl_r11_std: "22 Grafik PNG",
+        tbl_r11_pro: "49 Grafik PNG (+27 grafik eksklusif)",
+        tbl_r12_lbl: "Grafik Indeks & Radar",
+        tbl_r12_val: "4 Grafik Batang Indeks + 1 Grafik Radar (Kite Diagram)",
+        tbl_r13_lbl: "Grafik MDS & Goodness-of-Fit",
+        tbl_r13_std: "<strong>6 Grafik</strong> (Peta Ordinasi 2D, Stress, R²)",
+        tbl_r13_pro: "<strong>14 Grafik</strong> (+5 Shepard Diagram &amp; Residual Stress)",
+        tbl_r14_lbl: "Grafik Leverage & Kuadran",
+        tbl_r14_std: "<strong>6 Grafik</strong> Batang Leverage per dimensi &amp; gabungan",
+        tbl_r14_pro: "<strong>21 Grafik</strong> (+10 Matriks/Scatter Kuadran &amp; Stabilitas)",
+        tbl_r15_lbl: "Grafik MC & Multivariat",
+        tbl_r15_std: "<strong>2 Grafik</strong> Monte Carlo dasar",
+        tbl_r15_pro: "<strong>9 Grafik</strong> (+Boxplot MC, Heatmap, Violin &amp; PCA)",
+        tbl_cat_4: "Rekomendasi Penggunaan",
+        tbl_r16_lbl: "Target Pengguna Ideal",
+        tbl_r16_std: "Skripsi, Tugas Akhir, & Analisis Dasar",
+        tbl_r16_pro: "Tesis, Disertasi, Kajian Kebijakan, & Jurnal",
+        tbl_footer: "StatKitLab • SustainMDS Analyzer v1.0 | Metodologi RAPFISH-MDS (Pendekatan RAPFISH Excel)",
+
+        act_badge_status: '<span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span> Coming Soon • Dalam Pengembangan',
+        act_subtitle: "— Analisis Pemangku Kepentingan (Pendekatan MACTOR)",
+        act_method_pill: "Metode Prospektif Michel Godet",
+        act_lead: '<strong>ActorMap</strong> adalah perangkat lunak desktop mandiri untuk pemetaan strategi, relasi kekuatan, dan dinamika kepentingan antaraktor (<em>stakeholder analysis</em>) menggunakan pendekatan prospektif <strong>MACTOR</strong> (<em>Matrix of Alliances and Conflicts: Tactics, Objectives and Recommendations</em>) karya Michel Godet. Dirancang untuk memberikan transparansi perhitungan matematis secara penuh bagi peneliti kebijakan publik, perencanaan wilayah, dan tata kelola sumber daya.',
+        act_c1_tag: "01 • MATRIKS PENGARUH",
+        act_c1_desc: "Menghitung pengaruh langsung dan tidak langsung antaraktor beserta koefisien daya saing secara deterministik.",
+        act_c2_tag: "02 • POSISI & TUJUAN",
+        act_c2_title: "Aliansi (3CAA) & Konflik (3DAA)",
+        act_c2_desc: 'Menganalisis matriks posisi tertimbang (3MAO), konvergensi, divergensi, serta tingkat ambivalensi aktor (<em>EQ<sub>i</sub></em>).',
+        act_c3_tag: "03 • PEMETAAN VISUAL",
+        act_c3_title: "Peta Kuadran & Korespondensi",
+        act_c3_desc: "Menghasilkan peta pengaruh-ketergantungan 4 kuadran, peta korespondensi (CA), dan grafik jejaring aktor beresolusi tinggi.",
+        act_c4_tag: "04 • ALUR KERJA PRAKTIS",
+        act_c4_title: "Input Excel & Ekspor Laporan",
+        act_c4_desc: "Template input Excel siap pakai dengan ekspor seluruh matriks perhitungan dan ringkasan interpretasi otomatis.",
+        act_note: "ActorMap dirancang dalam satu edisi lengkap (Single Edition) dengan dukungan antarmuka dan laporan dwibahasa (Indonesia & Inggris).",
+        act_back_btn: "← Kembali ke SustainMDS Analyzer",
+
+        act_title: "Alur Pemesanan & Aktivasi Lisensi",
+        act_s1_tag: "LANGKAH 1",
+        act_s1_title: "Checkout di Toko Official",
+        act_s1_desc: "Pilih produk serta edisi yang diinginkan dan cantumkan <strong>alamat email aktif</strong> pada catatan pesanan.",
+        act_s2_tag: "LANGKAH 2",
+        act_s2_title: "Terima Serial Key",
+        act_s2_desc: "Serial Key resmi dan tautan unduhan installer dikirimkan melalui Chat Toko / Email Anda.",
+        act_s3_tag: "LANGKAH 3",
+        act_s3_title: "Instal di Windows 10/11",
+        act_s3_desc: "Jalankan installer 64-bit. Jika muncul peringatan SmartScreen, pilih <em>More info → Run anyway</em>.",
+        act_s4_tag: "LANGKAH 4",
+        act_s4_title: "Verifikasi OTP",
+        act_s4_desc: "Buka menu <em>License</em>, masukkan Email &amp; Serial Key, lalu konfirmasi kode OTP dari email Anda.",
+
+        faq_title: "Pertanyaan Umum (FAQ)",
+        faq_1_q: "Apakah aplikasi StatKitLab bisa berjalan di Windows 10 dan Windows 11?",
+        faq_1_a: 'Ya, seluruh aplikasi desktop StatKitLab mendukung sistem operasi <strong>Windows 10 dan Windows 11 (64-bit)</strong> secara mandiri (<em>standalone</em>). Tidak memerlukan instalasi Add-in makro di Microsoft Excel dan belum mendukung macOS.',
+        faq_2_q: "Apakah harus selalu terhubung ke internet saat mengolah data?",
+        faq_2_a: "Koneksi internet hanya diwajibkan saat aktivasi pertama kali (verifikasi OTP email). Setelah lisensi aktif, aplikasi dapat digunakan secara <strong>offline hingga maksimal 30 hari</strong> sebelum sistem melakukan revalidasi otomatis.",
+        faq_3_q: "Bagaimana jika muncul peringatan Windows Defender SmartScreen saat instalasi?",
+        faq_3_a: 'Peringatan SmartScreen muncul secara wajar pada aplikasi desktop independen baru. Anda cukup mengklik tulisan <strong>"More info"</strong> lalu klik tombol <strong>"Run anyway"</strong> untuk melanjutkan proses instalasi dengan aman.',
+
+        footer_store: "Toko Official",
+        footer_copy: "© 2026 StatKitLab. Hak Cipta Dilindungi."
+      },
+
+      en: {
+        nav_home: "Home",
+        nav_catalog: "Product Catalog",
+        nav_detail: "Product Details",
+        nav_dd_mds: "RAPFISH-MDS Sustainability Analysis",
+        nav_dd_act: "Stakeholder Analysis (MACTOR Approach)",
+        badge_avail_short: "Live",
+        badge_soon_short: "Soon",
+        nav_activation: "Activation",
+        nav_faq: "FAQ",
+        nav_cta: "Official Store",
+
+        hero_title: 'Standalone <span class="text-brand-teal dark:text-teal-400">Research &amp; Policy</span> Software Without Excel Macro Errors',
+        hero_desc: 'A suite of standalone desktop applications for Windows 10/11 (64-bit) featuring transparent methodologies, rigorous numerical validation, 600 DPI publication charts, and automated reporting.',
+        hero_btn_primary: "Explore Product Catalog",
+        hero_btn_secondary: "SustainMDS v1.0 Details",
+        hero_check_1: "✓ Standalone Windows 10/11",
+        hero_check_2: "✓ Perpetual License (One-Time Payment)",
+        hero_check_3: "✓ Non-Black-Box & Diagnostic Audit",
+
+        cat_eyebrow: "Software Lineup",
+        cat_title: "StatKitLab Product Catalog",
+        cat_desc: "Select a desktop application tailored to your research methodology to view features, analysis outputs, and licensing plans.",
+        cat_filter_all: "All (2)",
+        cat_filter_avail: "Available (1)",
+        cat_filter_soon: "Coming Soon (1)",
+        cat_badge_avail: '<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Available • v1.0',
+        cat_badge_soon: '<span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span> Coming Soon • v1.0',
+        cat_mds_desc: 'Multidimensional sustainability analysis desktop software based on the <strong>RAPFISH-MDS</strong> method (Kavanagh &amp; Pitcher). Features SMACOF ordination, <em>Leverage</em> sensitivity analysis, up to 500x Monte Carlo simulations, 600 DPI charts, and automated Word (.docx) reports.',
+        cat_mds_ed: "• Editions: Standard & Pro",
+        cat_act_desc: 'Stakeholder analysis desktop software utilizing Michel Godet\'s prospective <strong>MACTOR</strong> approach: direct/indirect influence matrices (MDI/MDII), competitiveness coefficients (<em>R<sub>i</sub></em>), alliance convergence (3CAA), conflict divergence (3DAA), and quadrant mapping.',
+        cat_act_ed: "• Release: Single Edition",
+        cat_os: "• OS: Windows 10/11 64-bit",
+        cat_btn_detail: "View Details & Licensing",
+        cat_btn_buy: "Buy →",
+        cat_btn_detail_act: "View Methodology & Features",
+
+        det_eyebrow: "Specifications & License Plans",
+        det_title: "Software Details",
+
+        feat_title: "Why SustainMDS Analyzer v1.0",
+        feat_sub: "Elimates legacy Excel macro Add-in compatibility issues while maintaining full methodological accountability for thesis committees and journal reviewers.",
+        feat_1_title: "Standalone Desktop App",
+        feat_1_desc: "Runs natively on 64-bit Windows 10/11 without installing macro Add-ins in Microsoft Excel. Excel is only used to populate clean input templates.",
+        feat_2_title: "Transparent Methodology",
+        feat_2_desc: 'Follows the international RAPFISH-MDS framework (Kavanagh &amp; Pitcher), openly reporting <em>Normalized Stress</em>, <em>R²</em>, <em>Leverage</em> sensitivity, and full parameter logs.',
+        feat_3_title: "600 DPI Charts & DOCX Drafts",
+        feat_3_desc: "No more blurry manual screenshots. Export print-ready figures up to 600 DPI alongside structured Microsoft Word (.docx) report drafts.",
+
+        gal_title: "SustainMDS Analysis Output Preview",
+        gal_sub: "All charts, evaluation matrices, and report documents are automatically generated in one organized archive.",
+        gal_1_title: "1. Ordination & Kite Diagrams",
+        gal_1_desc: "High-resolution single-dimension and multidimensional sustainability index plots.",
+        gal_2_title: "2. Leverage & Monte Carlo Analysis",
+        gal_2_desc: "Identifies key sensitive attributes and tests score stability up to 500 iterations.",
+        gal_3_title: "3. Word Report Draft (.docx)",
+        gal_3_desc: "Automated narrative interpretation, formulas, result tables, and references (Pro Edition).",
+        gal_4_title: "4. Quadrant & Stability Plots",
+        gal_4_desc: "Policy priority quadrant mapping and dimensional stability scatter matrices.",
+        gal_5_title: "5. MC Distribution & Multivariate PCA",
+        gal_5_desc: "Monte Carlo boxplots, violin plots, heatmaps, and complementary PCA biplots.",
+        gal_6_title: "6. Complete Excel Workbook (.xlsx)",
+        gal_6_desc: "Up to 48 structured sheets ready for inspection (raw data, MDS coordinates, MC, & audit).",
+
+        lic_title: "Choose Your SustainMDS Perpetual License",
+        lic_sub: "One-time payment for long-term usage on 1 active PC. Secure checkout via the StatKitLab Official Store.",
+        std_desc: "Ideal for undergraduate theses, capstone projects, baseline evaluations, and routine sustainability studies.",
+        std_f1: "✓ Validity: <strong>Perpetual (One-time payment)</strong>",
+        std_f2: "✓ Monte Carlo Simulation: <strong>2 – 100 iterations</strong>",
+        std_f3: "✓ Noise Parameter: <strong>Fixed (0.10)</strong>",
+        std_f4: "✓ Chart Export Resolution: <strong>150 / 200 DPI (22 PNG Charts)</strong>",
+        std_f5: "✓ <strong>25-Sheet</strong> Excel Workbook &amp; automatic ZIP archive",
+        std_f6: "✕ Automated Word (.docx) report draft export",
+        std_f7: "✕ Quadrant plots, multivariate PCA &amp; flexible noise",
+        std_btn: "Buy Standard",
+
+        pro_badge: "RECOMMENDED FOR THESIS & JOURNALS",
+        pro_desc: "Full-featured edition for master's theses, dissertations, policy studies, and peer-reviewed publications.",
+        pro_f1: "✓ Validity: <strong>Perpetual (One-time payment)</strong>",
+        pro_f2: "✓ Monte Carlo Simulation: <strong>2 – 500 iterations</strong>",
+        pro_f3: "✓ Noise Parameter: <strong>Flexible (0.05 – 0.20) + multi-SD tests</strong>",
+        pro_f4: "✓ Publication Chart Resolution: <strong>300 / 600 DPI (49 PNG Charts)</strong>",
+        pro_f5: "✓ <strong>Auto-generated Word (.docx) Report Draft</strong>",
+        pro_f6: "✓ <strong>48-Sheet</strong> Excel Workbook, Quadrant Plots, Shepard &amp; PCA",
+        pro_f7: "✓ Switchable between Standard and Professional profiles",
+        pro_btn: "Buy Professional",
+
+        tbl_title: "SustainMDS Analyzer Feature & Output Comparison",
+        tbl_sub: "RAPFISH-MDS Methodology (RAPFISH Excel Approach) • Standard vs Pro Edition",
+        tbl_col_aspect: "Aspect / Output Type",
+        tbl_col_pro: "PRO EDITION (Journals & Theses)",
+        tbl_cat_1: "Methodology & Computation Parameters",
+        tbl_r1_lbl: "Methodological Basis",
+        tbl_r1_val: "RAPFISH Excel Approach (MDS Ordination, Leverage & Monte Carlo)",
+        tbl_r2_lbl: "Core Results (Index, Stress, R²)",
+        tbl_r2_val: "100% Identical (same SMACOF algorithm & anchors)",
+        tbl_r3_lbl: "Monte Carlo (MC) Iterations",
+        tbl_r3_std: "2 – 100 Iterations",
+        tbl_r3_pro: "2 – 500 Iterations",
+        tbl_r4_lbl: "MC Noise Parameter",
+        tbl_r4_std: "Fixed (0.10)",
+        tbl_r4_pro: "Flexible (0.05 – 0.20) + multi-SD tests",
+        tbl_r5_lbl: "Profile Mode & Internal Validation",
+        tbl_r5_std: 'Standard Profile<br><span class="text-xs text-slate-600 dark:text-slate-400">(32/32 checks passed)</span>',
+        tbl_r5_pro: 'Selectable Standard/Pro Profile<br><span class="text-xs font-normal text-slate-700 dark:text-slate-300">(75/75 checks passed)</span>',
+        tbl_cat_2: "Document & Data Outputs",
+        tbl_r6_lbl: "Primary Archive File",
+        tbl_r6_val: "Automatically structured ZIP package",
+        tbl_r7_lbl: "Excel Report (.xlsx)",
+        tbl_r7_std: "<strong>25 Sheets</strong> (Data, MDS Index, MC &amp; Basic Leverage)",
+        tbl_r7_pro: "<strong>48 Sheets</strong> (+23 sheets: Quadrants, Sensitivity &amp; PCA)",
+        tbl_r8_lbl: "Automated Word Report (.docx)",
+        tbl_r8_std: "Not available",
+        tbl_r8_pro: "Included (Formulas, result tables & references)",
+        tbl_r9_lbl: "Audit & Guidance Reports",
+        tbl_r9_std: "Basic audit & text interpretation notes",
+        tbl_r9_pro: "Full audit + Quadrant Output Checklist",
+        tbl_cat_3: "Charts & Visualization Outputs",
+        tbl_r10_lbl: "Image Resolution (PNG)",
+        tbl_r10_pro: "300 / 600 DPI (Print & journal standard)",
+        tbl_r11_lbl: "Total Visualization Charts",
+        tbl_r11_std: "22 PNG Charts",
+        tbl_r11_pro: "49 PNG Charts (+27 exclusive charts)",
+        tbl_r12_lbl: "Index & Radar Charts",
+        tbl_r12_val: "4 Index Bar Charts + 1 Radar Chart (Kite Diagram)",
+        tbl_r13_lbl: "MDS & Goodness-of-Fit Charts",
+        tbl_r13_std: "<strong>6 Charts</strong> (2D Ordination Map, Stress, R²)",
+        tbl_r13_pro: "<strong>14 Charts</strong> (+5 Shepard Diagrams &amp; Stress Residuals)",
+        tbl_r14_lbl: "Leverage & Quadrant Charts",
+        tbl_r14_std: "<strong>6 Charts</strong> Leverage bars per dimension &amp; combined",
+        tbl_r14_pro: "<strong>21 Charts</strong> (+10 Quadrant &amp; Stability Matrices)",
+        tbl_r15_lbl: "MC & Multivariate Charts",
+        tbl_r15_std: "<strong>2 Charts</strong> Basic Monte Carlo plots",
+        tbl_r15_pro: "<strong>9 Charts</strong> (+MC Boxplot, Heatmap, Violin &amp; PCA)",
+        tbl_cat_4: "Recommended Use Case",
+        tbl_r16_lbl: "Ideal Target Users",
+        tbl_r16_std: "Undergraduate Theses, Capstones & Basic Analysis",
+        tbl_r16_pro: "Master's Theses, Dissertations, Policy & Journals",
+        tbl_footer: "StatKitLab • SustainMDS Analyzer v1.0 | RAPFISH-MDS Methodology (RAPFISH Excel Approach)",
+
+        act_badge_status: '<span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span> Coming Soon • In Development',
+        act_subtitle: "— Stakeholder Analysis (MACTOR Approach)",
+        act_method_pill: "Michel Godet Prospective Method",
+        act_lead: '<strong>ActorMap</strong> is a standalone desktop software application for strategic mapping, power-relation assessment, and multi-actor dynamics (<em>stakeholder analysis</em>) using Michel Godet\'s prospective <strong>MACTOR</strong> (<em>Matrix of Alliances and Conflicts: Tactics, Objectives and Recommendations</em>) approach. Built to provide full mathematical transparency for public policy researchers, regional planners, and resource governance analysts.',
+        act_c1_tag: "01 • INFLUENCE MATRICES",
+        act_c1_desc: "Deterministically computes direct and indirect actor influence matrices (MDI & MDII) along with competitiveness coefficients.",
+        act_c2_tag: "02 • POSITIONS & OBJECTIVES",
+        act_c2_title: "Alliances (3CAA) & Conflicts (3DAA)",
+        act_c2_desc: 'Evaluates weighted position matrices (3MAO), alliance convergence, conflict divergence, and actor ambivalence (<em>EQ<sub>i</sub></em>).',
+        act_c3_tag: "03 • VISUAL MAPPING",
+        act_c3_title: "Quadrant & Correspondence Maps",
+        act_c3_desc: "Generates 4-quadrant influence-dependence maps, correspondence analysis (CA) plots, and high-resolution actor network graphs.",
+        act_c4_tag: "04 • STREAMLINED WORKFLOW",
+        act_c4_title: "Excel Input & Report Export",
+        act_c4_desc: "Ready-to-use Excel input templates with automated export of all calculated matrices and structured interpretation summaries.",
+        act_note: "ActorMap is designed as a complete Single Edition featuring bilingual interface and report outputs (Indonesian & English).",
+        act_back_btn: "← Back to SustainMDS Analyzer",
+
+        act_title: "Ordering & License Activation Flow",
+        act_s1_tag: "STEP 1",
+        act_s1_title: "Checkout at Official Store",
+        act_s1_desc: "Select your desired product and edition, and include your <strong>active email address</strong> in the order note.",
+        act_s2_tag: "STEP 2",
+        act_s2_title: "Receive Serial Key",
+        act_s2_desc: "Your official Serial Key and installer download link will be delivered via Store Chat / Email.",
+        act_s3_tag: "STEP 3",
+        act_s3_title: "Install on Windows 10/11",
+        act_s3_desc: "Run the 64-bit installer. If Windows SmartScreen appears, click <em>More info → Run anyway</em>.",
+        act_s4_tag: "STEP 4",
+        act_s4_title: "Verify Email OTP",
+        act_s4_desc: "Open the <em>License</em> menu, enter your Email &amp; Serial Key, and confirm the OTP sent to your inbox.",
+
+        faq_title: "Frequently Asked Questions (FAQ)",
+        faq_1_q: "Do StatKitLab applications run on Windows 10 and Windows 11?",
+        faq_1_a: "Yes, all StatKitLab desktop applications support <strong>Windows 10 and Windows 11 (64-bit)</strong> natively. They do not require installing Excel macro Add-ins and do not currently support macOS.",
+        faq_2_q: "Do I need a constant internet connection to run analyses?",
+        faq_2_a: "An internet connection is only required during initial activation (email OTP verification). Once activated, the app works <strong>offline for up to 30 days</strong> before automatic revalidation.",
+        faq_3_q: "What if Windows Defender SmartScreen shows a warning during installation?",
+        faq_3_a: 'SmartScreen warnings are normal for newly released independent desktop applications. Simply click <strong>"More info"</strong> and then click <strong>"Run anyway"</strong> to proceed safely.',
+
+        footer_store: "Official Store",
+        footer_copy: "© 2026 StatKitLab. All Rights Reserved."
+      }
+    };
+
+    function selectProduct(productId, shouldScroll) {
+      const validProducts = ["sustainmds", "actormap"];
+      const target = validProducts.includes(productId) ? productId : "sustainmds";
+
+      validProducts.forEach((id) => {
+        const tab = document.getElementById("tab-" + id);
+        const panel = document.getElementById("panel-" + id);
+        if (!tab || !panel) return;
+
+        if (id === target) {
+          panel.classList.remove("hidden");
+          tab.setAttribute("aria-selected", "true");
+          tab.className = "px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-brand-teal text-white shadow-sm transition flex items-center gap-2";
+        } else {
+          panel.classList.add("hidden");
+          tab.setAttribute("aria-selected", "false");
+          tab.className = "px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-slate-600 dark:text-slate-300 hover:text-brand-navy dark:hover:text-white transition flex items-center gap-2";
+        }
+      });
+
+      try {
+        const url = new URL(window.location.href);
+        url.searchParams.set("app", target);
+        window.history.replaceState({}, "", url.toString());
+      } catch (e) {}
+
+      if (shouldScroll) {
+        const detailSection = document.getElementById("detail-produk");
+        if (detailSection) {
+          detailSection.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      }
+    }
+
+    function applyLanguage(lang) {
+      const dict = TRANSLATIONS[lang] || TRANSLATIONS.id;
+      document.documentElement.lang = lang;
+      localStorage.setItem("statkitlab_lang", lang);
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key] !== undefined) {
+          el.innerHTML = dict[key];
+        }
+      });
+
+      const badgeID = document.getElementById("langBadgeID");
+      const badgeEN = document.getElementById("langBadgeEN");
+      if (badgeID && badgeEN) {
+        if (lang === "en") {
+          badgeEN.className = "text-brand-teal dark:text-teal-300";
+          badgeID.className = "text-slate-400 dark:text-slate-500";
+        } else {
+          badgeID.className = "text-brand-teal dark:text-teal-300";
+          badgeEN.className = "text-slate-400 dark:text-slate-500";
+        }
+      }
+    }
+
     document.addEventListener("DOMContentLoaded", () => {
-      // 1. Pasang favicon & gambar dari SITE_CONFIG + fallback bersih jika belum ada file
+      const savedLang = localStorage.getItem("statkitlab_lang") || "id";
+      applyLanguage(savedLang);
+
+      const langToggle = document.getElementById("langToggle");
+      if (langToggle) {
+        langToggle.addEventListener("click", () => {
+          const current = localStorage.getItem("statkitlab_lang") || "id";
+          applyLanguage(current === "id" ? "en" : "id");
+        });
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      const initialApp = params.get("app");
+      if (initialApp === "actormap" || initialApp === "sustainmds") {
+        selectProduct(initialApp, window.location.hash === "#detail-produk");
+      }
+
+      const filterBtns = document.querySelectorAll(".catalog-filter-btn");
+      const catalogCards = document.querySelectorAll(".catalog-card");
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const filter = btn.getAttribute("data-filter");
+          filterBtns.forEach((b) => {
+            b.className = "catalog-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-brand-navy dark:hover:text-white transition";
+          });
+          btn.className = "catalog-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-brand-teal text-white shadow-sm transition";
+
+          catalogCards.forEach((card) => {
+            const status = card.getAttribute("data-status");
+            if (filter === "all" || status === filter) {
+              card.classList.remove("hidden");
+            } else {
+              card.classList.add("hidden");
+            }
+          });
+        });
+      });
+
       const favicon = document.getElementById("favicon");
       if (favicon && SITE_CONFIG.images.logo) {
         favicon.href = SITE_CONFIG.images.logo;
@@ -708,7 +1442,6 @@
         };
       });
 
-      // 2. Pasang tautan produk Shopee & pelacakan klik tombol beli ke GA4
       document.querySelectorAll("[data-link]").forEach((linkEl) => {
         const key = linkEl.getAttribute("data-link");
         if (SITE_CONFIG[key]) {
@@ -720,7 +1453,7 @@
             if (typeof gtag === "function") {
               gtag("event", "select_promotion", {
                 promotion_name: planName,
-                creative_name: "Shopee CTA Button",
+                creative_name: "Official Store CTA Button",
                 destination_url: linkEl.href
               });
             }
@@ -728,7 +1461,6 @@
         }
       });
 
-      // 3. Logika Toggle Tema Terang / Gelap
       const themeToggle = document.getElementById("themeToggle");
       if (themeToggle) {
         themeToggle.addEventListener("click", () => {
